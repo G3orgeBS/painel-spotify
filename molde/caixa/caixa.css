@@ -1,0 +1,310 @@
+/* Caixa Preta Sonora — módulo reutilizável, ESCOPADO sob #caixaPreta.
+   Extraído de teste-extrato/template-v3.html (extrato, horóscopo, geografia, semana,
+   pulos, underground, BPM, cartão). Sem piano/toca, sem CTA, sem header/nav da página de teste.
+   Variáveis vivem em #caixaPreta (não vazam). Modo claro do oficial = body.claro
+   (verificado em cloudflare/index.html: document.body.classList.toggle('claro',...)). */
+#caixaPreta,#caixaPreta *{box-sizing:border-box;margin:0;padding:0}
+#caixaPreta{--bg:#0b0a10;--card:rgba(20,17,24,.72);--card2:rgba(27,23,34,.78);--line:rgba(227,167,47,.16);--line2:rgba(245,239,227,.07);--txt:#f5efe3;--mut:#a79e91;--grn:#e3a72f;--grn2:#f2c14e;--yel:#f2c14e;--pink:#e3a72f;--blue:#a79e91;--spot:#1db954;--r:26px}
+#caixaPreta{color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+#caixaPreta section{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:26px 20px;margin:18px 0;opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s;box-shadow:0 24px 50px rgba(11,10,16,.38),inset 0 1px 0 rgba(255,255,255,.05);backdrop-filter:blur(10px)}
+#caixaPreta section.on{opacity:1;transform:none}
+#caixaPreta .kicker{display:flex;align-items:center;gap:9px;color:var(--grn);font-weight:800;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+#caixaPreta .kicker svg{width:19px;height:19px;flex:0 0 19px}
+#caixaPreta h2{font-size:clamp(26px,6.4vw,34px);letter-spacing:-.025em;line-height:1.12;margin:8px 0;font-weight:850}
+#caixaPreta .lead{color:var(--mut);margin-bottom:16px;max-width:42em}
+#caixaPreta .lead b{color:var(--txt)}
+#caixaPreta .big{font-size:clamp(48px,14vw,78px);font-weight:900;letter-spacing:-.035em;line-height:1;background:linear-gradient(92deg,var(--grn),var(--grn2));-webkit-background-clip:text;background-clip:text;color:transparent}
+#caixaPreta .big small{font-size:.32em;color:var(--mut);-webkit-text-fill-color:var(--mut)}
+#caixaPreta .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#caixaPreta .mini{background:rgba(14,12,19,.66);border:1px solid var(--line2);border-radius:18px;padding:16px}
+#caixaPreta .mini b{display:block;font-size:22px;letter-spacing:-.02em;line-height:1.15}
+#caixaPreta .mini span{color:var(--mut);font-size:13px;display:block;margin-top:3px}
+#caixaPreta button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#caixaPreta button:focus-visible,#caixaPreta a:focus-visible,#caixaPreta summary:focus-visible{outline:2px solid var(--grn);outline-offset:3px;border-radius:12px}
+#caixaPreta .bar-row{display:grid;grid-template-columns:44px 1fr auto;gap:3px 12px;align-items:center;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.09);cursor:pointer;text-align:left;width:100%}
+#caixaPreta .bar-row:last-child{border-bottom:0}
+#caixaPreta .bar-row img{width:44px;height:44px;border-radius:11px;object-fit:cover;grid-row:span 2;box-shadow:0 6px 16px rgba(11,10,16,.45)}
+#caixaPreta .bar-row .nm{font-weight:700;line-height:1.25}
+#caixaPreta .bar-row .pct{color:var(--mut);font-size:12px;font-weight:600}
+#caixaPreta .bar-track{grid-column:2/-1;height:9px;background:rgba(255,255,255,.06);border-radius:99px;overflow:hidden}
+#caixaPreta .bar-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#5a5142,var(--grn),var(--grn2));transition:width 1s cubic-bezier(.2,.8,.2,1)}
+#caixaPreta .bar-row .val{font-weight:850;color:var(--grn2);white-space:nowrap}
+#caixaPreta .detail{display:none;grid-column:1/-1;color:var(--mut);font-size:14px;background:rgba(14,12,19,.7);border:1px solid var(--line2);border-radius:13px;padding:11px 13px}
+#caixaPreta .bar-row.open .detail{display:block}
+#caixaPreta details{background:rgba(14,12,19,.55);border:1px solid var(--line2);border-radius:18px;padding:6px 16px;margin-top:12px}
+#caixaPreta summary{cursor:pointer;font-weight:750;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:52px;padding:8px 0;line-height:1.3}
+#caixaPreta summary::-webkit-details-marker{display:none}
+#caixaPreta summary .pm{flex:0 0 30px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--grn);font-size:18px;font-weight:800;transition:transform .3s,background .3s}
+#caixaPreta details[open] summary .pm{transform:rotate(45deg);background:rgba(142,128,103,.14)}
+#caixaPreta details .body{padding:2px 0 14px}
+#caixaPreta details p,#caixaPreta details li{color:var(--mut);font-size:14.5px;margin-top:8px}
+#caixaPreta details ul{margin-left:18px}
+#caixaPreta details b{color:var(--txt)}
+#caixaPreta .note{color:var(--mut);font-size:12.5px;margin-top:16px;line-height:1.55}
+#caixaPreta .vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin:14px 0}
+#caixaPreta .vs .mini{text-align:center;display:flex;flex-direction:column;justify-content:center}
+#caixaPreta .vs .x{align-self:center;font-weight:900;color:var(--yel);font-size:20px}
+#caixaPreta .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#caixaPreta .chip{border:1px solid var(--line);background:rgba(14,12,19,.66);color:var(--txt);padding:0 15px;min-height:44px;border-radius:999px;font-weight:750;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;transition:background .2s,color .2s,transform .15s}
+#caixaPreta .chip:active{transform:scale(.96)}
+#caixaPreta .chip.sel{background:var(--grn);color:#0e0c13;border-color:var(--grn)}
+#caixaPreta .monthbox{background:rgba(14,12,19,.66);border:1px solid var(--line2);border-radius:20px;padding:18px;min-height:150px}
+#caixaPreta .monthbox .m{color:var(--grn);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:12px}
+#caixaPreta .monthbox h3{font-size:26px;margin:5px 0 4px;letter-spacing:-.02em;line-height:1.15}
+#caixaPreta .monthbox p{color:var(--mut)}
+#caixaPreta .mbar{height:12px;background:rgba(255,255,255,.06);border-radius:99px;overflow:hidden;margin-top:14px}
+#caixaPreta .mbar i{display:block;height:100%;background:linear-gradient(90deg,var(--yel),var(--pink));transition:width .7s}
+#caixaPreta .withcover{display:flex;gap:16px;align-items:center}
+#caixaPreta .withcover img{width:88px;height:88px;border-radius:16px;object-fit:cover;flex:0 0 88px;box-shadow:0 14px 30px rgba(11,10,16,.5)}
+@media(max-width:430px){
+ #caixaPreta .withcover img{width:72px;height:72px;flex-basis:72px}
+}
+#caixaPreta .gauge{height:22px;border-radius:99px;background:linear-gradient(90deg,#16141d,#8e8067 55%,#f0bf6a);position:relative;margin:20px 0 8px}
+#caixaPreta .gauge i{position:absolute;top:-6px;width:4px;height:34px;background:#ffffff;border-radius:4px;transition:left 1.2s cubic-bezier(.2,.8,.2,1);box-shadow:0 2px 10px rgba(11,10,16,.6)}
+#caixaPreta .scale{display:flex;justify-content:space-between;gap:8px;color:var(--mut);font-size:12px}
+#caixaPreta .pulse{display:flex;align-items:center;gap:18px}
+#caixaPreta .heart{width:92px;height:92px;flex:0 0 92px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff5964,#c1121f 72%);display:grid;place-items:center;animation:cb-beat .504s infinite alternate ease-in-out;box-shadow:0 16px 36px rgba(193,18,31,.40)}
+#caixaPreta .heart svg{width:42px;height:42px}
+@keyframes cb-beat{from{transform:scale(1)}to{transform:scale(1.09)}}
+#caixaPreta .btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#9a8c74,var(--grn));color:#0e0c13;font-weight:900;padding:0 28px;min-height:54px;border-radius:999px;text-decoration:none;margin:7px 4px;font-size:16px;box-shadow:0 14px 32px rgba(142,128,103,.28);transition:transform .15s}
+#caixaPreta .btn:active{transform:scale(.97)}
+#caixaPreta .btn.alt{background:transparent;color:var(--grn2);border:1.5px solid var(--grn);box-shadow:none}
+#caixaPreta .stars{position:relative;overflow:hidden}
+#caixaPreta .stars:before{content:"✦ ✧ · ✦ · ✧ ✦ · · ✦ ✧ · ✦";position:absolute;inset:10px 16px auto;color:rgba(240,191,106,.35);letter-spacing:18px;font-size:14px;pointer-events:none;white-space:nowrap;overflow:hidden}
+#caixaPreta .spotlink{display:inline-flex;align-items:center;gap:7px;margin-top:10px;background:var(--grn);color:#0e0c13;font-weight:850;font-size:13.5px;padding:8px 15px;border-radius:999px;text-decoration:none;transition:transform .15s}
+#caixaPreta .spotlink:active{transform:scale(.96)}
+#caixaPreta .spotlink svg{width:15px;height:15px}
+#caixaPreta .worldmap{position:relative;margin:16px 0 6px;border:1px solid var(--line2);border-radius:20px;background:radial-gradient(600px 300px at 50% 0,rgba(194,186,171,.08),transparent 65%),#100e15;overflow:hidden}
+#caixaPreta .worldmap>svg{display:block;width:100%;height:auto}
+#caixaPreta .flagpin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px;min-width:44px;min-height:44px;justify-content:flex-end;transition:transform .2s;z-index:2}
+#caixaPreta .flagpin .flag{width:30px;height:21px;border-radius:4px;overflow:hidden;box-shadow:0 4px 12px rgba(11,10,16,.55),0 0 0 1.5px rgba(255,255,255,.35);display:block}
+#caixaPreta .flagpin .flag svg{display:block;width:100%;height:100%}
+#caixaPreta .flagpin .stem{width:2px;height:9px;background:rgba(255,255,255,.55);border-radius:2px}
+#caixaPreta .flagpin .dot{width:7px;height:7px;border-radius:50%;background:#ffffff;box-shadow:0 0 0 3px rgba(142,128,103,.45)}
+#caixaPreta .flagpin.sel{transform:translate(-50%,-100%) scale(1.18);z-index:3}
+#caixaPreta .flagpin.sel .flag{box-shadow:0 6px 16px rgba(11,10,16,.6),0 0 0 2.5px var(--grn)}
+#caixaPreta .geolist{display:flex;flex-direction:column}
+#caixaPreta .geoartist{display:flex;gap:13px;align-items:center;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.09)}
+#caixaPreta .geoartist:last-child{border-bottom:0}
+#caixaPreta .geoartist img{width:52px;height:52px;border-radius:13px;object-fit:cover;flex:0 0 52px;box-shadow:0 8px 20px rgba(11,10,16,.45)}
+#caixaPreta .geoartist .info{flex:1;min-width:0}
+#caixaPreta .geoartist b{display:block;line-height:1.25}
+#caixaPreta .geoartist span{color:var(--mut);font-size:13px}
+#caixaPreta .geoartist .spotlink{margin-top:0;flex:0 0 auto;padding:7px 12px;font-size:12.5px}
+@media(max-width:430px){
+ #caixaPreta .geoartist .spotlink span{display:none}
+ #caixaPreta .geoartist .spotlink{padding:9px}
+}
+#caixaPreta .wk{display:flex;gap:6px;align-items:flex-end;height:138px;margin:18px 0 6px}
+#caixaPreta .wk button{flex:1;display:flex;flex-direction:column;align-items:center;gap:7px;height:100%;justify-content:flex-end;padding:0}
+#caixaPreta .wk i{display:block;width:100%;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--grn2),#5a5142);height:0;transition:height 1s cubic-bezier(.2,.8,.2,1)}
+#caixaPreta .wk button.fds i{background:linear-gradient(180deg,var(--pink),#6a5f4d)}
+#caixaPreta .wk span{color:var(--mut);font-size:12px;font-weight:700;line-height:1.25;text-align:center}
+#caixaPreta .trackrow{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.09)}
+#caixaPreta .trackrow:last-child{border-bottom:0}
+#caixaPreta .trackrow img{width:50px;height:50px;border-radius:12px;object-fit:cover;flex:0 0 50px;box-shadow:0 8px 20px rgba(11,10,16,.45)}
+#caixaPreta .trackrow .info{flex:1;min-width:0}
+#caixaPreta .trackrow b{display:block;line-height:1.28}
+#caixaPreta .trackrow span{color:var(--mut);font-size:13px}
+#caixaPreta .trackrow .spotlink{margin-top:0;flex:0 0 auto;padding:7px 12px;font-size:12.5px}
+@media(max-width:430px){
+ #caixaPreta .trackrow .spotlink span{display:none}
+ #caixaPreta .trackrow .spotlink{padding:9px}
+}
+#caixaPreta .detail .spotlink{margin-top:9px}
+#caixaPreta .conv{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+#caixaPreta .convbox{background:rgba(14,12,19,.66);border:1px solid var(--line2);border-radius:20px;padding:18px;margin-top:12px;text-align:center}
+#caixaPreta .convbox .num{font-size:clamp(38px,11vw,56px);font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--grn2)}
+#caixaPreta .convbox p{color:var(--mut);margin-top:7px}
+#caixaPreta input[type=range]{width:100%;accent-color:var(--grn);height:44px;cursor:pointer}
+#caixaPreta .sliderlab{display:flex;justify-content:space-between;color:var(--mut);font-size:12px;font-weight:700;margin-top:-6px}
+#caixaPreta .toggle{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+#caixaPreta .toggle button{border:1px solid var(--line);background:rgba(14,12,19,.66);border-radius:16px;min-height:56px;padding:10px;font-weight:800;transition:background .25s,color .25s,transform .15s}
+#caixaPreta .toggle button small{display:block;color:var(--mut);font-weight:650;font-size:12px;margin-top:2px}
+#caixaPreta .toggle button.sel{background:var(--grn);color:#0e0c13;border-color:var(--grn)}
+#caixaPreta .toggle button.sel small{color:#16141d}
+#caixaPreta .shufflebar{height:18px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden;margin:12px 0 6px}
+#caixaPreta .shufflebar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--pink),var(--yel));transition:width .9s cubic-bezier(.2,.8,.2,1)}
+#caixaPreta .strata{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:16px 0 4px}
+#caixaPreta .strata button{border:1px solid var(--line);background:rgba(14,12,19,.66);border-radius:16px;padding:12px 4px;min-height:64px;font-weight:850;font-size:13px;line-height:1.3;transition:background .2s,transform .15s}
+#caixaPreta .strata button small{display:block;color:var(--mut);font-weight:700;font-size:11.5px;margin-top:3px}
+#caixaPreta .strata button.sel{background:var(--grn);color:#0e0c13;border-color:var(--grn)}
+#caixaPreta .strata button.sel small{color:#16141d}
+#caixaPreta .bands{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:16px 0 4px}
+#caixaPreta .bands button{border:1px solid var(--line);background:rgba(14,12,19,.66);border-radius:16px;padding:12px 4px;min-height:64px;font-weight:850;font-size:13px;line-height:1.3;transition:background .2s,transform .15s}
+#caixaPreta .bands button small{display:block;color:var(--mut);font-weight:700;font-size:11.5px;margin-top:3px}
+#caixaPreta .bands button.sel{background:var(--pink);color:#121018;border-color:var(--pink)}
+#caixaPreta .bands button.sel small{color:#1d1925}
+#caixaPreta .housebtn{cursor:pointer}
+#caixaPreta .wk button.sel span{color:var(--grn2)}
+#caixaPreta .wk button.sel i{filter:brightness(1.25)}
+#caixaPreta .fadein{animation:cb-fadein .45s ease}
+@keyframes cb-fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#caixaPreta .topnav{position:sticky;top:10px;z-index:30;margin:18px -4px 2px;background:rgba(14,13,20,.82);border:1px solid var(--line);border-radius:999px;backdrop-filter:blur(14px);box-shadow:0 16px 36px rgba(11,10,16,.45);overflow:hidden}
+#caixaPreta .topnav .rail{padding:6px}
+#caixaPreta .topnav a{flex:0 0 auto;scroll-snap-align:start;color:var(--mut);text-decoration:none;font-weight:800;font-size:13px;padding:9px 15px;border-radius:999px;transition:background .2s,color .2s}
+#caixaPreta .topnav a:hover,#caixaPreta .topnav a:focus-visible{background:rgba(142,128,103,.16);color:var(--grn2)}
+#caixaPreta .railwrap{position:relative}
+#caixaPreta .rail{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding:6px 22px 12px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+ -webkit-mask-image:linear-gradient(90deg,#0b0a10 88%,transparent);mask-image:linear-gradient(90deg,#0b0a10 88%,transparent)}
+#caixaPreta .rail::-webkit-scrollbar{display:none}
+#caixaPreta .rail>*{scroll-snap-align:start;flex:0 0 auto}
+#caixaPreta .raildots{display:flex;gap:6px;justify-content:center;margin-top:2px}
+#caixaPreta .raildots i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.22);transition:width .3s,background .3s}
+#caixaPreta .raildots i.on{width:20px;background:var(--yel)}
+#caixaPreta .worldmap{margin:18px -20px 8px;border-left:0;border-right:0;border-radius:0}
+#caixaPreta .mapinner{position:relative;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+#caixaPreta .worldmap>svg,#caixaPreta .mapinner>svg{display:block;width:100%;height:auto}
+#caixaPreta .flagpin{padding:6px;min-width:64px;min-height:64px}
+#caixaPreta .flagpin .chip{display:flex;flex-direction:column;align-items:center;gap:3px;background:rgba(13,11,18,.88);border:1.5px solid rgba(255,255,255,.75);border-radius:11px;padding:5px 7px 4px;box-shadow:0 10px 24px rgba(11,10,16,.65)}
+#caixaPreta .flagpin .flag{width:52px;height:36px;border-radius:5px;box-shadow:0 0 0 1.5px rgba(255,255,255,.9)}
+#caixaPreta .flagpin .pais{color:#ffffff;font-size:11px;font-weight:850;letter-spacing:.02em;line-height:1;white-space:nowrap;text-shadow:0 1px 3px #0b0a10}
+#caixaPreta .flagpin .stem{height:14px;width:2.5px;background:rgba(255,255,255,.85)}
+#caixaPreta .flagpin .dot{width:10px;height:10px;box-shadow:0 0 0 4px rgba(142,128,103,.45),0 0 0 6px rgba(11,10,16,.35)}
+#caixaPreta .flagpin.sel .chip{border-color:var(--grn);box-shadow:0 12px 28px rgba(11,10,16,.7),0 0 0 2px var(--grn)}
+#caixaPreta .flagpin.sel{transform:translate(-50%,-100%) scale(1.1)}
+#caixaPreta .mapreset{position:absolute;right:12px;bottom:12px;z-index:5;background:rgba(14,12,19,.85);border:1px solid var(--line);color:var(--grn2);font-weight:800;font-size:12.5px;padding:9px 14px;border-radius:999px;backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .3s}
+#caixaPreta .mapreset.on{opacity:1;pointer-events:auto}
+#caixaPreta .geolegend{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 14px}
+#caixaPreta .geolegend button{border:1px solid var(--line2);background:rgba(14,12,19,.66);border-radius:999px;padding:8px 13px;min-height:40px;font-weight:750;font-size:13px;display:inline-flex;gap:7px;align-items:center;transition:border-color .2s,background .2s}
+#caixaPreta .geolegend button b{color:var(--grn2)}
+#caixaPreta .geolegend button.sel{border-color:var(--grn);background:rgba(142,128,103,.14)}
+#caixaPreta .split{position:relative;height:330px;border-radius:22px;overflow:hidden;border:1px solid var(--line2);margin:16px 0 6px;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;background:#0e0d14}
+#caixaPreta .split .layer{position:absolute;inset:0;padding:22px;overflow:hidden}
+#caixaPreta .split .layer.util{background:radial-gradient(420px 260px at 12% 0,rgba(194,186,171,.28),transparent 65%),linear-gradient(160deg,#15121b,#100e16)}
+#caixaPreta .split .layer.fds{background:radial-gradient(420px 260px at 88% 0,rgba(199,191,178,.30),transparent 65%),linear-gradient(200deg,#14111a,#0f0d14);clip-path:inset(0 0 0 var(--pos,50%))}
+#caixaPreta .split .layer img{position:absolute;bottom:-26px;width:150px;height:150px;object-fit:cover;border-radius:22px;opacity:.9;box-shadow:0 22px 44px rgba(11,10,16,.55)}
+#caixaPreta .split .layer.util img{left:20px;transform:rotate(-5deg)}
+#caixaPreta .split .layer.fds img{right:20px;transform:rotate(5deg)}
+#caixaPreta .split .tag{display:inline-flex;align-items:center;gap:8px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;font-size:12px;padding:7px 13px;border-radius:999px;background:rgba(11,10,16,.38);border:1px solid rgba(255,255,255,.16)}
+#caixaPreta .split .tag svg{width:17px;height:17px}
+#caixaPreta .split .layer.fds .tag{position:absolute;right:22px;top:22px;color:#f0ebe2}
+#caixaPreta .split .layer.util .tag{color:#eee9e0}
+#caixaPreta .split .stat{position:absolute;top:76px;max-width:46%}
+#caixaPreta .split .layer.util .stat{left:22px}
+#caixaPreta .split .layer.fds .stat{right:22px;text-align:right}
+#caixaPreta .split .stat b{display:block;font-size:clamp(34px,9vw,48px);letter-spacing:-.03em;line-height:1}
+#caixaPreta .split .stat span{color:rgba(255,255,255,.78);font-size:13.5px;display:block;margin-top:6px;line-height:1.45}
+#caixaPreta .split .divider{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:linear-gradient(180deg,transparent,#ffffff 18%,#ffffff 82%,transparent);transform:translateX(-1px);z-index:4;pointer-events:none}
+#caixaPreta .split .grip{position:absolute;top:50%;left:var(--pos,50%);transform:translate(-50%,-50%);z-index:5;width:52px;height:52px;border-radius:50%;background:rgba(14,12,19,.88);border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;backdrop-filter:blur(8px);box-shadow:0 14px 32px rgba(11,10,16,.55);pointer-events:none}
+#caixaPreta .split .grip svg{width:26px;height:26px;color:#ffffff}
+#caixaPreta .split .hint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:4;background:rgba(11,10,16,.45);border:1px solid rgba(255,255,255,.16);color:#ffffff;font-size:12px;font-weight:750;padding:6px 13px;border-radius:999px;white-space:nowrap;pointer-events:none}
+#caixaPreta .splitrange{margin-top:2px}
+@media(max-width:430px){
+ #caixaPreta .split{height:310px}
+ #caixaPreta .split .stat{max-width:48%}
+ #caixaPreta .split .layer img{width:118px;height:118px}
+}
+@media(prefers-reduced-motion:reduce){
+ #caixaPreta .mapinner{transition:none}
+ #caixaPreta .flagpin.sel .dot{animation:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #caixaPreta .heart{animation:none}
+ #caixaPreta section{transition:none;opacity:1;transform:none}
+}
+#caixaPreta .cardwrap{display:flex;flex-direction:column;align-items:center;gap:16px}
+#caixaPreta #cb-profileCard{width:min(100%,420px);height:auto;aspect-ratio:4/5;border-radius:24px;box-shadow:0 30px 64px rgba(11,10,16,.58),0 0 0 1px var(--line);background:#0e0c13}
+#caixaPreta .cardactions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+#caixaPreta .cardactions .btn{margin:0}
+#caixaPreta #cb-shareStatus{min-height:20px;text-align:center}
+#caixaPreta{--tap-bg:rgba(14,12,19,.66);--tap-line:rgba(204,197,184,.28);--tap-glow:0 0 0 1px rgba(204,197,184,.10),0 10px 24px rgba(11,10,16,.28);--sel-bg:rgba(142,128,103,.16);--sel-line:var(--grn);--cover:56px;--cover-lg:80px;--cover-r:14px}
+#caixaPreta section{scroll-margin-top:96px}
+#caixaPreta .topnav{margin-top:16px}
+#caixaPreta .topnav a{min-height:44px;display:inline-flex;align-items:center}
+#caixaPreta .topnav a.on{background:var(--grn);color:#0e0c13}
+#caixaPreta .lead{margin-bottom:14px;font-size:15.5px}
+#caixaPreta .hero-num{font-size:clamp(44px,12vw,68px);font-weight:900;letter-spacing:-.035em;line-height:1.02;background:linear-gradient(92deg,var(--grn),var(--grn2));-webkit-background-clip:text;background-clip:text;color:transparent;margin:4px 0 10px}
+#caixaPreta .hero-num small{display:block;font-size:14px;letter-spacing:.02em;color:var(--mut);-webkit-text-fill-color:var(--mut);font-weight:700;margin-top:5px}
+#caixaPreta .hero-sub{color:var(--mut);font-size:14px;margin-top:10px}
+#caixaPreta .note{border-top:1px solid var(--line2);padding-top:11px;margin-top:18px;font-size:12.5px}
+#caixaPreta #cb-shareStatus{border-top:0;padding-top:0}
+#caixaPreta .chip,#caixaPreta .signcard,#caixaPreta .geolegend button,#caixaPreta .toggle button,#caixaPreta .strata button,#caixaPreta .bands button,#caixaPreta .mapreset,#caixaPreta summary,#caixaPreta .bar-row,#caixaPreta .wk button,#caixaPreta .topnav a,#caixaPreta .spotlink,#caixaPreta .btn{border-color:var(--tap-line);box-shadow:var(--tap-glow);transition:background .2s,color .2s,border-color .2s,transform .15s,box-shadow .2s,filter .2s}
+#caixaPreta .chip,#caixaPreta .geolegend button,#caixaPreta .mapreset{min-height:44px}
+#caixaPreta .chip:hover,#caixaPreta .signcard:hover,#caixaPreta .geolegend button:hover,#caixaPreta .toggle button:hover,#caixaPreta .strata button:hover,#caixaPreta .bands button:hover,#caixaPreta .bar-row:hover{filter:brightness(1.12)}
+#caixaPreta .chip:active,#caixaPreta .signcard:active,#caixaPreta .geolegend button:active,#caixaPreta .toggle button:active,#caixaPreta .strata button:active,#caixaPreta .bands button:active,#caixaPreta .spotlink:active,#caixaPreta .btn:active{transform:scale(.97)}
+#caixaPreta .chip.sel,#caixaPreta .signcard.sel,#caixaPreta .geolegend button.sel,#caixaPreta .bar-row.open,#caixaPreta details[open]{background:var(--sel-bg);border-color:var(--sel-line);box-shadow:0 0 0 1.5px var(--sel-line),0 12px 28px rgba(11,10,16,.32)}
+#caixaPreta .toggle button.sel,#caixaPreta .strata button.sel{background:var(--grn);border-color:var(--grn);box-shadow:0 0 0 1.5px var(--grn),0 12px 28px rgba(142,128,103,.22)}
+#caixaPreta .bands button.sel{box-shadow:0 0 0 1.5px var(--pink),0 12px 28px rgba(199,191,178,.22)}
+#caixaPreta .wk button.sel span{color:#0e0c13;background:var(--grn2);border-radius:999px;padding:2px 8px}
+#caixaPreta .wk button.fds.sel span{background:var(--pink);color:#121018}
+#caixaPreta .flagpin.sel .chip{border-color:var(--grn)}
+#caixaPreta summary{min-height:54px}
+#caixaPreta details[open] summary{color:var(--grn2)}
+#caixaPreta button:focus-visible,#caixaPreta a:focus-visible,#caixaPreta summary:focus-visible{outline:2.5px solid var(--grn2);outline-offset:3px}
+#caixaPreta .flagpin.sel .dot{animation:none!important}
+#caixaPreta section{transition:opacity .65s ease,transform .65s ease}
+#caixaPreta .bar-row img,#caixaPreta .geoartist img,#caixaPreta .trackrow img{width:var(--cover);height:var(--cover);flex:0 0 var(--cover);border-radius:var(--cover-r);aspect-ratio:1}
+#caixaPreta .bar-row{grid-template-columns:var(--cover) 1fr auto}
+#caixaPreta .withcover img{width:var(--cover-lg);height:var(--cover-lg);flex:0 0 var(--cover-lg);border-radius:16px;aspect-ratio:1}
+#caixaPreta .split .layer img{border-radius:18px;aspect-ratio:1}
+#caixaPreta img.cover-img{background:rgba(255,255,255,.06);opacity:0;transition:opacity .45s ease}
+#caixaPreta img.cover-img.loaded{opacity:1}
+#caixaPreta .spotlink{min-height:44px;padding:7px 14px 7px 8px}
+#caixaPreta .spotlink .spot-thumb{width:30px;height:30px;border-radius:9px;object-fit:cover;flex:0 0 30px;box-shadow:0 4px 12px rgba(11,10,16,.35)}
+#caixaPreta .geoartist .spotlink,#caixaPreta .trackrow .spotlink{padding:7px 12px 7px 7px}
+@media(max-width:430px){
+ #caixaPreta .withcover img{width:72px;height:72px;flex-basis:72px}
+ #caixaPreta .geoartist .spotlink span,#caixaPreta .trackrow .spotlink span{display:none}
+ #caixaPreta .geoartist .spotlink,#caixaPreta .trackrow .spotlink{padding:7px}
+}
+@media(prefers-reduced-motion:reduce){
+ #caixaPreta .heart{animation:none!important}
+ #caixaPreta img.cover-img{transition:none;opacity:1}
+}
+#caixaPreta .worldmap{--map-head:104px;overflow:hidden}
+#caixaPreta .mapinner{padding-top:var(--map-head);padding-bottom:10px;background:radial-gradient(600px 300px at 50% 0,rgba(194,186,171,.10),transparent 65%),linear-gradient(180deg,#121018,#100e15)}
+#caixaPreta .flagpin{z-index:4}
+#caixaPreta .flagpin.sel{z-index:5}
+#caixaPreta .signlabel{display:block;color:var(--yel);font-weight:850;letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin:16px 0 8px}
+#caixaPreta .signselectwrap{position:relative}
+#caixaPreta .signselect{width:100%;min-height:56px;appearance:none;-webkit-appearance:none;background:rgba(15,13,20,.88);border:1.5px solid rgba(240,191,106,.45);border-radius:18px;color:#f3f0e9;font:inherit;font-weight:850;font-size:17px;padding:0 52px 0 18px;cursor:pointer;box-shadow:var(--tap-glow);transition:border-color .2s,background .2s}
+#caixaPreta .signselect:hover{border-color:var(--yel)}
+#caixaPreta .signselect:focus-visible{outline:2.5px solid var(--yel);outline-offset:3px}
+#caixaPreta .signselectwrap>svg{position:absolute;right:18px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:var(--yel);pointer-events:none}
+#caixaPreta .signrail{margin-top:12px}
+#caixaPreta .signcard{scroll-snap-align:start;flex:0 0 132px;text-align:left;background:rgba(15,13,20,.8);border:1px solid rgba(240,191,106,.25);border-radius:18px;padding:13px;min-height:104px;transition:border-color .2s,transform .2s,background .2s;box-shadow:var(--tap-glow)}
+#caixaPreta .signcard .glyph{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(240,191,106,.45);color:var(--yel);font-size:21px;line-height:1;margin-bottom:8px;background:rgba(240,191,106,.08)}
+#caixaPreta .signcard b{display:block;font-size:16px;line-height:1.15}
+#caixaPreta .signcard span{color:var(--mut);font-size:12px;display:block;margin-top:3px;line-height:1.35}
+#caixaPreta .signcard.sel{border-color:var(--yel);background:rgba(240,191,106,.14);transform:translateY(-2px);box-shadow:0 0 0 1.5px var(--yel),0 12px 28px rgba(11,10,16,.32)}
+#caixaPreta .signcard:active{transform:scale(.97)}
+#caixaPreta #cb-signBox{margin-top:12px;background:rgba(15,13,20,.8);border:1px solid rgba(240,191,106,.28);border-radius:20px;padding:18px}
+#caixaPreta #cb-signBox .m{color:var(--yel)}
+#caixaPreta #cb-signBox h3{font-size:27px;letter-spacing:-.02em;line-height:1.15;margin:5px 0 6px}
+#caixaPreta #cb-signBox .phrase{color:#e4ddce;font-size:16.5px;line-height:1.5}
+#caixaPreta #cb-signBox .owner{color:var(--mut);margin-top:9px;font-size:14px}
+#caixaPreta #cb-signBox .owner b{color:var(--txt)}
+#caixaPreta .signtracks{margin-top:8px}
+#caixaPreta [hidden]{display:none!important}
+
+/* ===== modo claro do oficial: body.claro (paleta recalibrada, cartão/mapa/duelo seguem escuros de propósito) ===== */
+body.claro #caixaPreta{--card:#fffdf6;--card2:#f6efe0;--line:rgba(185,126,22,.28);--line2:rgba(27,22,32,.12);--txt:#1b1620;--mut:#6e6455;--grn:#b97e16;--grn2:#8f610e;--yel:#b97e16;--pink:#b97e16;--blue:#6e6455;--tap-bg:#f6efe0;--tap-line:rgba(185,126,22,.35);--tap-glow:0 0 0 1px rgba(185,126,22,.08),0 10px 24px rgba(27,22,32,.10);--sel-bg:rgba(185,126,22,.12);--sel-line:#b97e16;color:var(--txt)}
+body.claro #caixaPreta section{background:linear-gradient(165deg,#ffffff,#f5f2ed);border-color:#ddd5c6;box-shadow:0 1px 2px rgba(23,20,30,.05),0 16px 34px -20px rgba(23,20,30,.28);backdrop-filter:none}
+body.claro #caixaPreta .topnav{background:rgba(255,255,255,.9);border-color:#ddd5c6;box-shadow:0 10px 24px -12px rgba(23,20,30,.25)}
+body.claro #caixaPreta .topnav a.on{color:#ffffff}
+body.claro #caixaPreta .mini,body.claro #caixaPreta .monthbox,body.claro #caixaPreta .convbox,body.claro #caixaPreta details,body.claro #caixaPreta .detail{background:#f5f2ed;border-color:#e4dccd}
+body.claro #caixaPreta .chip,body.claro #caixaPreta .toggle button,body.claro #caixaPreta .strata button,body.claro #caixaPreta .bands button,body.claro #caixaPreta .geolegend button{background:#ffffff;color:var(--txt)}
+body.claro #caixaPreta .chip.sel,body.claro #caixaPreta .toggle button.sel,body.claro #caixaPreta .strata button.sel{background:var(--grn);color:#ffffff;border-color:var(--grn)}
+body.claro #caixaPreta .toggle button.sel small,body.claro #caixaPreta .strata button.sel small{color:#f0ebe2}
+body.claro #caixaPreta .bands button.sel{background:var(--pink);color:#ffffff;border-color:var(--pink)}
+body.claro #caixaPreta .bands button.sel small{color:#f5f2ed}
+body.claro #caixaPreta .bar-track,body.claro #caixaPreta .mbar,body.claro #caixaPreta .shufflebar{background:rgba(19,17,25,.10)}
+body.claro #caixaPreta .bar-row,body.claro #caixaPreta .trackrow,body.claro #caixaPreta .geoartist{border-bottom-color:rgba(19,17,25,.14)}
+body.claro #caixaPreta .stars:before{color:rgba(153,102,15,.35)}
+body.claro #caixaPreta .signselect{background:#f3f0e9;border-color:rgba(153,102,15,.5);color:#15131c}
+body.claro #caixaPreta .signcard{background:#f3f0e9;border-color:rgba(153,102,15,.32)}
+body.claro #caixaPreta .signcard.sel{background:rgba(240,191,106,.28);border-color:var(--yel)}
+body.claro #caixaPreta #cb-signBox{background:#f3f0e9;border-color:rgba(153,102,15,.32)}
+body.claro #caixaPreta #cb-signBox .phrase{color:#1e1a26}
+body.claro #caixaPreta .spotlink{background:var(--grn);color:#ffffff}
+body.claro #caixaPreta .btn{background:linear-gradient(180deg,#6b604e,var(--grn));color:#ffffff}
+body.claro #caixaPreta .btn.alt{background:transparent;color:var(--grn2);border-color:var(--grn)}
+body.claro #caixaPreta img.cover-img{background:rgba(19,17,25,.06)}
+body.claro #caixaPreta .raildots i{background:rgba(19,17,25,.22)}
+body.claro #caixaPreta .raildots i.on{background:var(--yel)}
+body.claro #caixaPreta .wk button.sel span{color:#ffffff;background:var(--grn)}
+body.claro #caixaPreta .wk button.fds.sel span{background:var(--pink);color:#ffffff}
+body.claro #caixaPreta .gauge i{background:#131119}
+body.claro #caixaPreta details[open] summary{color:var(--grn2)}
+/* mapa, duelo dividido e canvas do cartão permanecem escuros no claro (destaque, como wrapped/poster do oficial) */

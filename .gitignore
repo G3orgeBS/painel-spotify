@@ -1,0 +1,34 @@
+# Dados pessoais de escuta — nunca versionar
+historico/
+molde/clientes/*/dados.json
+molde/saida/
+dados-painel.json
+*.zip
+
+# Backups e versões anteriores
+backup*/
+index-anterior*.html
+*-backup.html
+
+# Divulgação e mídia gerada
+divulgacao-instagram/
+screenshots*/
+*.png
+*.jpg
+*.mp4
+
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+
+# Sistema e editor
+.DS_Store
+.vscode/
+.idea/
+
+# Segredos
+.env
+*.env
+*token*
+*secret*

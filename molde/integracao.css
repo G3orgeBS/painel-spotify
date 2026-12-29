@@ -1,0 +1,242 @@
+/* Integração Caixa Preta Sonora no painel oficial — molde v1 */
+.cb-hero{position:relative;overflow:hidden;border:1px solid rgba(204,197,184,.22);border-radius:26px;padding:26px 22px 20px;margin:0 0 14px;background:radial-gradient(560px 300px at 88% -20%,rgba(142,128,103,.28),transparent 60%),linear-gradient(160deg,#131019,#0e0d14 70%);color:#f8f6f2;box-shadow:0 18px 44px rgba(11,10,16,.35)}
+.cb-hero .cb-lab{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#ccc5b8}
+.cb-hero .cb-big{font-size:clamp(30px,7.4vw,46px);line-height:1.04;font-weight:900;letter-spacing:-.02em;margin:8px 0 6px}
+.cb-hero .cb-big b{color:#8e8067}
+.cb-hero .cb-sub{color:#cfc9c0;font-size:14.5px;max-width:56ch}
+.cb-hero .cb-sub b{color:#f0bf6a}
+/* três atalhos da primeira tela: vidro fosco, ícone próprio, hierarquia */
+.cb-atalhos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.cb-atalho{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:112px;padding:14px 13px 12px;border-radius:18px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#faf8f5;font:inherit;text-align:left;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 24px rgba(11,10,16,.22);transition:transform .16s,border-color .16s,background .16s}
+.cb-atalho:hover{transform:translateY(-2px);border-color:rgba(204,197,184,.45);background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.04))}
+.cb-atalho:active{transform:scale(.97)}
+.cb-atalho-ico{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:13px;border:1px solid rgba(255,255,255,.16);background:rgba(11,10,16,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.cb-atalho-ico svg{width:22px;height:22px}
+.cb-a-extrato .cb-atalho-ico{color:#f0bf6a}
+.cb-a-signos .cb-atalho-ico{color:#e4ddce}
+.cb-a-mapa .cb-atalho-ico{color:#b8ae9d}
+.cb-atalho-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cb-atalho-txt b{font-size:14.5px;font-weight:850;line-height:1.18;letter-spacing:-.01em}
+.cb-atalho-txt small{font-size:11.5px;font-weight:600;line-height:1.25;color:#c1bbb0}
+.cb-atalho-seta{position:absolute;top:12px;right:10px;color:rgba(255,255,255,.45)}
+.cb-atalho-seta svg{width:15px;height:15px;display:block}
+.cb-atalho:focus-visible,.cb-play-chip:focus-visible{outline:2px solid #8e8067;outline-offset:2px}
+@media(max-width:420px){.cb-atalhos{gap:8px}.cb-atalho{min-height:106px;padding:12px 10px 10px;border-radius:16px}.cb-atalho-ico{width:36px;height:36px;border-radius:11px}.cb-atalho-txt b{font-size:13px}.cb-atalho-txt small{font-size:10.5px}}
+@media(min-width:900px){.cb-atalhos{max-width:720px}.cb-atalho{min-height:118px;padding:16px}.cb-atalho-txt b{font-size:15.5px}}
+.cb-conta{margin-top:14px;padding-top:10px;border-top:1px solid rgba(255,255,255,.09);color:#aea698;font-size:12px}
+body.claro .cb-hero{background:radial-gradient(560px 300px at 88% -20%,rgba(142,128,103,.18),transparent 60%),linear-gradient(160deg,#f7f5f1,#fbfaf7 70%);color:#131119;border-color:rgba(107,96,78,.3);box-shadow:0 14px 34px rgba(24,21,31,.12)}
+body.claro .cb-hero .cb-lab{color:#292332}
+body.claro .cb-hero .cb-sub{color:#292432}
+body.claro .cb-hero .cb-sub b{color:#ab7312}
+body.claro .cb-atalho{background:linear-gradient(160deg,rgba(255,255,255,.75),rgba(255,255,255,.4));border-color:rgba(34,30,42,.22);color:#131119;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 10px 24px rgba(24,21,31,.1)}
+body.claro .cb-atalho:hover{border-color:rgba(107,96,78,.5)}
+body.claro .cb-atalho-ico{background:rgba(255,255,255,.65);border-color:rgba(34,30,42,.18)}
+body.claro .cb-a-extrato .cb-atalho-ico{color:#ab7312}
+body.claro .cb-a-signos .cb-atalho-ico{color:#95866c}
+body.claro .cb-a-mapa .cb-atalho-ico{color:#231e2b}
+body.claro .cb-atalho-txt small{color:#665e50}
+body.claro .cb-atalho-seta{color:rgba(19,17,25,.4)}
+body.claro .cb-conta{color:#776e5e;border-top-color:rgba(19,17,25,.1)}
+#caixaPreta{scroll-margin-top:84px;margin-top:18px}
+#caixaPreta>section,#caixaPreta .cb-sec{scroll-margin-top:84px}
+/* vinil da campeã no piano de Sons */
+.cb-vinyl{display:none;align-items:center;gap:16px;margin:14px 0 4px;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--card2)}
+.cb-vinyl.on{display:flex}
+.cb-disc{position:relative;flex:0 0 84px;width:84px;height:84px;border-radius:50%;background:repeating-radial-gradient(circle,#0f0e15 0 2px,#131119 2px 4px);box-shadow:0 10px 26px rgba(11,10,16,.45),inset 0 0 0 1px rgba(255,255,255,.08);animation:cb-spin 7s linear infinite}
+.cb-disc img{position:absolute;inset:22px;width:40px;height:40px;border-radius:50%;object-fit:cover}
+.cb-disc::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:var(--bg);box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+@keyframes cb-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cb-disc{animation:none}}
+.cb-vinyl .cb-vlab{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--grn2)}
+.cb-vinyl .cb-vtitle{font-size:18px;font-weight:900;line-height:1.2;margin:2px 0}
+.cb-vinyl .cb-vsub{color:var(--mut);font-size:13.5px}
+.cb-vinyl .cb-vactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.cb-vplay{min-height:44px;padding:9px 16px;border-radius:999px;border:0;background:var(--grn);color:#0e0c13;font:inherit;font-weight:900;cursor:pointer}
+.cb-vplay:active{transform:scale(.97)}
+.cb-vlink{display:inline-flex;align-items:center;min-height:44px;padding:9px 6px;color:var(--mut);font-weight:700;font-size:13.5px}
+/* chip de play nas listas de faixas do oficial */
+.cb-play-chip{flex:0 0 44px;width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(142,128,103,.14);border:1px solid rgba(142,128,103,.45);color:var(--grn2);cursor:pointer;transition:transform .15s,background .15s}
+.cb-play-chip svg{width:18px;height:18px}
+.cb-play-chip:active{transform:scale(.94)}
+.cb-play-chip.is-playing{background:var(--grn);color:#0e0c13}
+body.claro .cb-play-chip{color:#292332}
+@media(max-width:640px){.cb-vinyl{gap:12px;padding:12px}.cb-disc{flex-basis:72px;width:72px;height:72px}.cb-disc img{inset:19px;width:34px;height:34px}}
+/* ajustes de encaixe no oficial */
+#caixaPreta .topnav{top:66px}
+#caixaPreta section{scroll-margin-top:142px}
+.cb-disc img{inset:15px;width:54px;height:54px}
+@media(max-width:640px){.cb-disc img{inset:13px;width:46px;height:46px}}
+@media(min-width:900px){.cb-hero{grid-column:1/-1}}
+
+/* ===== Paleta enxuta (molde v1.2.0, aprovada 29/12/2026) =====
+   Preto Caixa #0B0A10 + Marfim #F5EFE3 ~90%; Dourado Âmbar #E3A72F só
+   em número-herói, seleção e CTA; Verde Spotify #1DB954 só no botão
+   "Ouvir no Spotify". Gráficos em marfim/taupe, pico/líder em dourado. */
+.cb-hero{border-color:rgba(227,167,47,.28);background:radial-gradient(560px 300px at 88% -20%,rgba(227,167,47,.16),transparent 60%),linear-gradient(160deg,#17131f,#0b0a10 70%);color:#f5efe3}
+.cb-hero .cb-lab{color:#a79e91}
+.cb-hero .cb-big{color:#f5efe3}
+.cb-hero .cb-big b{color:#e3a72f}
+.cb-hero .cb-sub{color:#c9c0ae}
+.cb-hero .cb-sub b{color:#f2c14e}
+.cb-atalho{color:#f5efe3}
+.cb-atalho:hover{border-color:rgba(227,167,47,.5)}
+.cb-a-extrato .cb-atalho-ico,.cb-a-signos .cb-atalho-ico,.cb-a-mapa .cb-atalho-ico{color:#f5efe3}
+.cb-atalho-txt small{color:#a79e91}
+.cb-atalho:focus-visible,.cb-play-chip:focus-visible{outline:2px solid #e3a72f;outline-offset:2px}
+.cb-conta{color:#a79e91}
+body.claro .cb-hero{background:radial-gradient(560px 300px at 88% -20%,rgba(185,126,22,.14),transparent 60%),linear-gradient(160deg,#fffdf6,#f7f1e3 70%);color:#1b1620;border-color:rgba(185,126,22,.35);box-shadow:0 14px 34px rgba(27,22,32,.10)}
+body.claro .cb-hero .cb-lab{color:#8f610e}
+body.claro .cb-hero .cb-big{color:#1b1620}
+body.claro .cb-hero .cb-big b{color:#b97e16}
+body.claro .cb-hero .cb-sub{color:#6e6455}
+body.claro .cb-hero .cb-sub b{color:#8f610e}
+body.claro .cb-atalho{color:#1b1620;border-color:rgba(185,126,22,.28)}
+body.claro .cb-atalho:hover{border-color:rgba(185,126,22,.55)}
+body.claro .cb-a-extrato .cb-atalho-ico,body.claro .cb-a-signos .cb-atalho-ico,body.claro .cb-a-mapa .cb-atalho-ico{color:#1b1620}
+body.claro .cb-atalho-txt small{color:#6e6455}
+body.claro .cb-conta{color:#6e6455}
+/* gráficos do oficial: marfim/taupe; pico e líder em dourado */
+.bar i{background:linear-gradient(90deg,#8a7d68,#e8dfc8)}
+.bars i{background:#a79e91}
+.bars button.on i{background:#e3a72f}
+.gx-bar .gx-col{background:linear-gradient(180deg,#e8dfc8,#8a7d68)}
+.gx-bar.gx-peak .gx-col{background:linear-gradient(180deg,#f2c14e,#e3a72f)}
+.gx-fill{background:linear-gradient(90deg,#8a7d68,#e8dfc8)}
+.gx-rrow.gx-leader .gx-fill{background:linear-gradient(90deg,#b97e16,#f2c14e)}
+.gx-eq button{background:linear-gradient(180deg,#e8dfc8,#8a7d68)}
+.months i{background:linear-gradient(180deg,#e8dfc8,#8a7d68)}
+.gx-ring .gx-fgc{stroke:#e8dfc8}
+body.claro .bar i{background:linear-gradient(90deg,#b8a888,#8a7d68)}
+body.claro .bars i{background:#b8a888}
+body.claro .bars button.on i{background:#b97e16}
+body.claro .gx-bar .gx-col{background:linear-gradient(180deg,#c9b995,#8a7d68)}
+body.claro .gx-bar.gx-peak .gx-col{background:linear-gradient(180deg,#e3a72f,#b97e16)}
+body.claro .gx-fill{background:linear-gradient(90deg,#8a7d68,#c9b995)}
+body.claro .gx-eq button{background:linear-gradient(180deg,#c9b995,#8a7d68)}
+body.claro .gx-ring .gx-fgc{stroke:#8a7d68}
+body.claro .seg button.on,body.claro .chiprow button.on{color:#1b1620}
+/* Caixa Preta: barras marfim/taupe, fim de semana em dourado.
+   Coração do BPM vermelho de verdade (pedido de George, 29/12/2026):
+   exceção pontual à paleta enxuta, como o verde do Spotify. */
+#caixaPreta .bar-fill{background:linear-gradient(90deg,#8a7d68,#e8dfc8)}
+#caixaPreta .wk i{background:linear-gradient(180deg,#e8dfc8,#8a7d68)}
+#caixaPreta .wk button.fds i{background:linear-gradient(180deg,#f2c14e,#b97e16)}
+#caixaPreta .gauge{background:linear-gradient(90deg,#2a2433,#a79e91 55%,#e3a72f)}
+#caixaPreta .heart{background:radial-gradient(circle at 35% 35%,#ff5964,#c1121f 72%);box-shadow:0 16px 36px rgba(193,18,31,.40);color:#fff5f0}
+body.claro #caixaPreta .heart{background:radial-gradient(circle at 35% 35%,#e5383b,#a4161a 72%);box-shadow:0 16px 36px rgba(164,22,26,.32)}
+#caixaPreta .btn{background:linear-gradient(180deg,#f2c14e,#e3a72f);color:#1b1620;box-shadow:0 14px 32px rgba(227,167,47,.25)}
+#caixaPreta .btn.alt{background:transparent;color:#f2c14e;border:1.5px solid #e3a72f;box-shadow:none}
+body.claro #caixaPreta .btn{background:linear-gradient(180deg,#e3a72f,#b97e16);color:#1b1620}
+body.claro #caixaPreta .btn.alt{background:transparent;color:#8f610e;border-color:#b97e16}
+body.claro #caixaPreta .chip.sel,body.claro #caixaPreta .toggle button.sel,body.claro #caixaPreta .strata button.sel,body.claro #caixaPreta .bands button.sel{color:#1b1620}
+body.claro #caixaPreta .wk button.sel span,body.claro #caixaPreta .wk button.fds.sel span{color:#1b1620}
+/* Verde Spotify: só no botão Ouvir/Abrir no Spotify */
+#caixaPreta .spotlink,body.claro #caixaPreta .spotlink{background:#1db954;color:#04150a;box-shadow:0 10px 24px rgba(29,185,84,.22)}
+.cb-vlink{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:999px;background:#1db954;color:#04150a;font-weight:850;font-size:13.5px;text-decoration:none}
+.preview-player__spotify{background:#1db954;color:#04150a;padding:0 14px;border-radius:999px;font-weight:800}
+.preview-player__spotify:hover,.preview-player__spotify:focus-visible{color:#04150a;filter:brightness(1.08)}
+.g9play{background:#e8dfc8;color:#1b1620}
+body.claro .g9play{background:#8a7d68;color:#fffdf6}
+.cb-play-chip{background:rgba(245,239,227,.08);border:1px solid rgba(245,239,227,.28);color:#f5efe3}
+.cb-play-chip.is-playing{background:#e3a72f;color:#1b1620;border-color:#e3a72f}
+body.claro .cb-play-chip{background:rgba(27,22,32,.06);border-color:rgba(27,22,32,.22);color:#1b1620}
+body.claro .cb-play-chip.is-playing{background:#b97e16;color:#1b1620;border-color:#b97e16}
+
+#caixaPreta .signcard .glyph{color:#e3a72f;font-family:"Segoe UI Symbol","Noto Sans Symbols 2",system-ui,sans-serif}
+body.claro #caixaPreta .signcard .glyph{color:#8f610e}
+.gx-wkey .gx-glow{background:linear-gradient(0deg,rgba(227,167,47,.55),transparent)}
+
+/* ===== Botão flutuante "Faça o seu!" + folha de como funciona (v1.3.0) =====
+   Acompanha a rolagem no canto inferior direito, acima da tabbar mobile;
+   recua para cima do player quando ele abre; encolhe ao rolar para baixo
+   e expande ao parar/voltar. Dourado = CTA da paleta enxuta. */
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px) + 68px)}
+body.preview-open{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px) + var(--preview-player-h) + 80px)}
+.cb-fab{position:fixed;right:14px;bottom:calc(62px + env(safe-area-inset-bottom,0px) + 12px);z-index:55;
+  display:inline-flex;align-items:center;gap:9px;min-height:52px;max-width:calc(100vw - 28px);
+  padding:0 20px 0 16px;border-radius:999px;border:1px solid rgba(242,193,78,.65);
+  background:linear-gradient(180deg,#f2c14e,#e3a72f);color:#1b1620;font:inherit;font-size:15.5px;font-weight:900;letter-spacing:-.01em;
+  cursor:pointer;box-shadow:0 16px 38px -10px rgba(227,167,47,.55),0 10px 26px rgba(11,10,16,.45),inset 0 1px 0 rgba(255,255,255,.55);
+  transition:bottom .35s cubic-bezier(.4,0,.2,1),padding .25s,gap .25s,transform .16s,box-shadow .2s,opacity .25s;
+  animation:cb-fab-in .55s cubic-bezier(.2,.9,.3,1.2) .5s both}
+@keyframes cb-fab-in{from{opacity:0;transform:translateY(18px) scale(.92)}to{opacity:1;transform:none}}
+.cb-fab:hover{transform:translateY(-2px);box-shadow:0 20px 44px -10px rgba(227,167,47,.65),0 12px 28px rgba(11,10,16,.45),inset 0 1px 0 rgba(255,255,255,.55)}
+.cb-fab:active{transform:scale(.96)}
+.cb-fab:focus-visible{outline:2px solid #f2c14e;outline-offset:3px}
+.cb-fab-ico{display:inline-flex;flex:none}
+.cb-fab-ico svg{width:20px;height:20px;display:block}
+.cb-fab-txt{white-space:nowrap;overflow:hidden;max-width:160px;opacity:1;transition:max-width .28s cubic-bezier(.4,0,.2,1),opacity .2s}
+.cb-fab.compact{gap:0;padding:0 16px}
+.cb-fab.compact .cb-fab-txt{max-width:0;opacity:0}
+body.preview-open .cb-fab{bottom:calc(62px + env(safe-area-inset-bottom,0px) + 8px + var(--preview-player-h) + 10px)}
+body.claro .cb-fab{background:linear-gradient(180deg,#e3a72f,#b97e16);border-color:rgba(143,97,14,.6);
+  box-shadow:0 16px 36px -12px rgba(185,126,22,.6),0 10px 24px rgba(27,22,32,.28),inset 0 1px 0 rgba(255,255,255,.5)}
+@media(min-width:1024px){
+  body{padding-bottom:84px}
+  body.preview-open{padding-bottom:calc(var(--preview-player-h) + 96px)}
+  .cb-fab{right:28px;bottom:24px;min-height:54px;font-size:16px}
+  body.preview-open .cb-fab{bottom:calc(16px + var(--preview-player-h) + 12px)}
+}
+/* folha/modal de como funciona */
+.cb-faca{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(11,10,16,.68);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.cb-faca.on{display:flex}
+.cb-faca-card{position:relative;width:min(560px,100%);max-height:calc(100dvh - 24px);overflow-y:auto;
+  background:linear-gradient(165deg,#17131f,#0b0a10 72%);color:#f5efe3;
+  border:1px solid rgba(227,167,47,.35);border-bottom:0;border-radius:26px 26px 0 0;
+  padding:26px 24px calc(22px + env(safe-area-inset-bottom,0px));
+  box-shadow:0 -18px 60px rgba(11,10,16,.6);animation:cb-faca-up .38s cubic-bezier(.2,.9,.3,1) both}
+@keyframes cb-faca-up{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.cb-faca-x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(245,239,227,.25);background:rgba(245,239,227,.06);color:#f5efe3;
+  font:inherit;font-size:18px;line-height:1;cursor:pointer}
+.cb-faca-x:active{transform:scale(.94)}
+.cb-faca-x:focus-visible,.cb-faca-btn:focus-visible,.cb-faca-guia:focus-visible,.cb-faca-copy:focus-visible{outline:2px solid #e3a72f;outline-offset:2px}
+.cb-faca-lab{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#a79e91}
+.cb-faca-card h2{font-size:clamp(24px,6vw,31px);line-height:1.12;font-weight:900;letter-spacing:-.02em;margin:8px 44px 6px 0}
+.cb-faca-card h2 b{color:#e3a72f}
+.cb-faca-sub{color:#c9c0ae;font-size:14.5px;line-height:1.5;margin:0 0 18px}
+.cb-faca-passos{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}
+.cb-faca-passos li{display:flex;gap:13px;align-items:flex-start}
+.cb-faca-num{flex:none;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid rgba(227,167,47,.55);color:#f2c14e;font-size:13.5px;font-weight:900;background:rgba(227,167,47,.08)}
+.cb-faca-passos b{display:block;font-size:15px;line-height:1.3}
+.cb-faca-passos span{color:#c9c0ae;font-size:13.5px;line-height:1.45}
+.cb-faca-msg{display:flex;align-items:center;gap:10px;border:1px dashed rgba(227,167,47,.45);border-radius:16px;
+  padding:12px 14px;margin:0 0 16px;background:rgba(227,167,47,.06)}
+.cb-faca-msg p{flex:1;margin:0;font-size:14.5px;font-weight:700;line-height:1.4}
+.cb-faca-copy{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(245,239,227,.3);
+  background:transparent;color:#f5efe3;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.cb-faca-copy:active{transform:scale(.96)}
+.cb-faca-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:56px;
+  border:0;border-radius:999px;background:linear-gradient(180deg,#f2c14e,#e3a72f);color:#1b1620;
+  font:inherit;font-size:16.5px;font-weight:900;cursor:pointer;
+  box-shadow:0 16px 38px -12px rgba(227,167,47,.6),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .16s}
+.cb-faca-btn svg{width:20px;height:20px}
+.cb-faca-btn:active{transform:scale(.97)}
+.cb-faca-btn[disabled]{opacity:.75;cursor:default}
+.cb-faca-nota{color:#a79e91;font-size:12.5px;line-height:1.45;text-align:center;margin:10px 4px 0}
+.cb-faca-guia{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:6px;
+  color:#f2c14e;font-size:14.5px;font-weight:800;text-decoration:none}
+body.claro .cb-faca{background:rgba(27,22,32,.5)}
+body.claro .cb-faca-card{background:linear-gradient(165deg,#fffdf6,#f7f1e3 72%);color:#1b1620;border-color:rgba(185,126,22,.45);
+  box-shadow:0 -18px 60px rgba(27,22,32,.35)}
+body.claro .cb-faca-lab{color:#8f610e}
+body.claro .cb-faca-card h2 b{color:#b97e16}
+body.claro .cb-faca-sub,body.claro .cb-faca-passos span{color:#6e6455}
+body.claro .cb-faca-num{color:#8f610e;border-color:rgba(185,126,22,.6);background:rgba(185,126,22,.08)}
+body.claro .cb-faca-msg{border-color:rgba(185,126,22,.5);background:rgba(185,126,22,.07)}
+body.claro .cb-faca-copy{color:#1b1620;border-color:rgba(27,22,32,.3)}
+body.claro .cb-faca-btn{background:linear-gradient(180deg,#e3a72f,#b97e16)}
+body.claro .cb-faca-nota{color:#6e6455}
+body.claro .cb-faca-guia{color:#8f610e}
+body.claro .cb-faca-x{color:#1b1620;border-color:rgba(27,22,32,.25);background:rgba(27,22,32,.05)}
+@media(min-width:1024px){
+  .cb-faca{align-items:center;padding:24px}
+  .cb-faca-card{border-bottom:1px solid rgba(227,167,47,.35);border-radius:26px;padding:32px 34px 26px}
+  body.claro .cb-faca-card{border-bottom-color:rgba(185,126,22,.45)}
+}
+@media(prefers-reduced-motion:reduce){
+  .cb-fab,.cb-faca-card{animation:none}
+  .cb-fab,.cb-fab-txt{transition:none}
+}

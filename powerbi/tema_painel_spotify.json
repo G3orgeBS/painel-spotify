@@ -1,0 +1,42 @@
+{
+  "name": "Painel Spotify — preto sóbrio",
+  "dataColors": [
+    "#1DB954",
+    "#E8E8E8",
+    "#8A8A8A",
+    "#4CC9F0",
+    "#F72585",
+    "#FFC300",
+    "#7B61FF",
+    "#FF7B54"
+  ],
+  "background": "#0B0B0B",
+  "foreground": "#F5F5F5",
+  "tableAccent": "#1DB954",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#141414"
+              }
+            }
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#2A2A2A"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

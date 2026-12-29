@@ -1,0 +1,770 @@
+{
+  "metodo": "Contagem transparente por palavras-chave multilíngues (pt/en/es, sem acentos e sem diferenciar maiúsculas) nos títulos das 3.166 faixas únicas de dados-painel.json e dos 13 álbuns salvos (3.179 títulos). Cada título conta no máximo 1 ocorrência por tema, mas pode entrar em mais de um tema. Stopwords, sufixos de edição (remaster, live, remix, versão) e nomes próprios óbvios não são palavras-chave; as palavras-chave de cada tema estão listadas em palavras_chave para auditoria. Exemplos são os primeiros títulos encontrados na base, sem repetir título+artista.",
+  "temas": [
+    {
+      "tema": "música e gêneros",
+      "ocorrencias": 102,
+      "palavras_chave": [
+        "music",
+        "musica",
+        "song",
+        "songs",
+        "cancao",
+        "rock",
+        "blues",
+        "reggae",
+        "jazz",
+        "funk",
+        "samba",
+        "ritmo",
+        "rhythm",
+        "melody",
+        "melodia"
+      ],
+      "exemplos": [
+        "Bora Ouvir um Samba — NohFi, Fino Du Rap, Jonathas Noh, Akins Kintê",
+        "Bandulu Jazz — Audio Lotion, Alex Gamma, Rene Luther",
+        "Rock with You - Single Version — Michael Jackson",
+        "Plute Funk — TOMOYASTONE",
+        "Inner City Blues — Sly Dunbar"
+      ]
+    },
+    {
+      "tema": "amor",
+      "ocorrencias": 82,
+      "palavras_chave": [
+        "love",
+        "lover",
+        "loving",
+        "beloved",
+        "amor",
+        "paixao",
+        "romance",
+        "romantico",
+        "amante",
+        "amar",
+        "amo"
+      ],
+      "exemplos": [
+        "The Look of Love — DJ Cam Quartet",
+        "Give Me Your Love — cleaned",
+        "If You Don't Want My Love — Jalen Ngonda",
+        "Modern Love - 2018 Remaster — David Bowie",
+        "Haja Amor — Luiz Caldas"
+      ]
+    },
+    {
+      "tema": "pessoas e relações",
+      "ocorrencias": 81,
+      "palavras_chave": [
+        "man",
+        "men",
+        "woman",
+        "women",
+        "girl",
+        "girls",
+        "boy",
+        "boys",
+        "lady",
+        "ladies",
+        "homem",
+        "homens",
+        "mulher",
+        "mulheres",
+        "menina",
+        "menino"
+      ],
+      "exemplos": [
+        "Rich Man Poor Man — The Gladiators",
+        "Woman Of The Ghetto — Marlena Shaw",
+        "Clean up Woman — Betty Wright",
+        "The Richest Man In Babylon — Thievery Corporation",
+        "Happy Man — Jungle"
+      ]
+    },
+    {
+      "tema": "dia e sol",
+      "ocorrencias": 73,
+      "palavras_chave": [
+        "day",
+        "days",
+        "dia",
+        "dias",
+        "sun",
+        "sol",
+        "sunshine",
+        "morning",
+        "manha",
+        "amanhecer",
+        "sunrise"
+      ],
+      "exemplos": [
+        "Everybody Loves The Sunshine — Takuya Kuroda, José James",
+        "De alegria raiou o dia — Carlos Dafé",
+        "Summer Sun — Common Saints",
+        "One Day — Björk",
+        "Dias Ácidos — Declinium"
+      ]
+    },
+    {
+      "tema": "natureza e mar",
+      "ocorrencias": 57,
+      "palavras_chave": [
+        "sea",
+        "mar",
+        "ocean",
+        "oceano",
+        "rio",
+        "river",
+        "agua",
+        "water",
+        "terra",
+        "earth",
+        "floresta",
+        "forest",
+        "jungle",
+        "mata",
+        "vento",
+        "wind",
+        "chuva",
+        "rain",
+        "onda",
+        "wave",
+        "praia",
+        "beach"
+      ],
+      "exemplos": [
+        "Banho de Mar — Reis do Nada, Re.Significa",
+        "Tidal Wave Outro — Tom Misch, Yussef Dayes",
+        "Onda (Citação A onda) — Rael, Mano Brown, Dom Filó",
+        "Onda — Cassiano",
+        "Tidal Wave — Butcher Brown"
+      ]
+    },
+    {
+      "tema": "cores",
+      "ocorrencias": 54,
+      "palavras_chave": [
+        "black",
+        "preto",
+        "preta",
+        "blue",
+        "azul",
+        "red",
+        "vermelho",
+        "vermelha",
+        "green",
+        "verde",
+        "white",
+        "branco",
+        "branca",
+        "yellow",
+        "amarelo",
+        "golden",
+        "dourado",
+        "dourada"
+      ],
+      "exemplos": [
+        "Tao Blue — Caê",
+        "Black Catbird — the Garifuna Collective",
+        "Céu Azul — Paula Toller",
+        "Blue on Black — Kenny Wayne Shepherd",
+        "Cocktail Blue — Dave Allison"
+      ]
+    },
+    {
+      "tema": "estrada e viagem",
+      "ocorrencias": 51,
+      "palavras_chave": [
+        "road",
+        "estrada",
+        "caminho",
+        "way",
+        "viagem",
+        "travel",
+        "travelling",
+        "journey",
+        "highway",
+        "train",
+        "trem",
+        "ride",
+        "riding",
+        "volta",
+        "voltar",
+        "partida"
+      ],
+      "exemplos": [
+        "Trem — Suricato",
+        "On My Way to Harlem — Gregory Porter",
+        "Trem da Central — Sandra Sá",
+        "I've Got To Travel Alone — Tiwayo",
+        "The Way Out — THE BAND FEEL"
+      ]
+    },
+    {
+      "tema": "tempo e memória",
+      "ocorrencias": 47,
+      "palavras_chave": [
+        "time",
+        "tempo",
+        "memoria",
+        "memory",
+        "memories",
+        "ontem",
+        "yesterday",
+        "amanha",
+        "tomorrow",
+        "forever",
+        "eternidade",
+        "ano",
+        "anos",
+        "year",
+        "years"
+      ],
+      "exemplos": [
+        "Wasted Years - 2015 Remaster — Iron Maiden",
+        "In The Night Time — The Cold Stares",
+        "O Tempo — Alienação Afrofuturista, Dow Raiz",
+        "Time Machine — Basement Freaks",
+        "Hard Time Pressure — Sugar Minott"
+      ]
+    },
+    {
+      "tema": "espiritualidade",
+      "ocorrencias": 44,
+      "palavras_chave": [
+        "alma",
+        "spirit",
+        "espirito",
+        "jah",
+        "god",
+        "deus",
+        "heaven",
+        "ceu",
+        "angel",
+        "anjo",
+        "prayer",
+        "oracao",
+        "santo",
+        "santa",
+        "divino",
+        "sagrado",
+        "fe",
+        "faith"
+      ],
+      "exemplos": [
+        "Andar com fé — Gilberto Gil",
+        "Alma — Zélia Duncan",
+        "Céu Azul — Paula Toller",
+        "Sina - JAH-VAN — Arnaldo Antunes, Rincon Sapiência, BiD, Fernando Nunes",
+        "Nem um Dia - JAH-VAN — Chico César, BiD, Fernando Nunes"
+      ]
+    },
+    {
+      "tema": "casa, lugar e pertencimento",
+      "ocorrencias": 41,
+      "palavras_chave": [
+        "home",
+        "casa",
+        "house",
+        "lar",
+        "morada",
+        "place",
+        "lugar",
+        "aqui",
+        "here",
+        "onde",
+        "where",
+        "raiz",
+        "raizes",
+        "origem"
+      ],
+      "exemplos": [
+        "Back Home — Limes, aimless",
+        "Um Lugar Do Caralho — Jupiter Apple",
+        "Anybody Home — The Soul Surfers",
+        "A Casa é Sua — Arnaldo Antunes",
+        "Herança do Som de um Lugar — As Ganhadeiras de Itapuã, XANDDY HARMONIA"
+      ]
+    },
+    {
+      "tema": "movimento e energia",
+      "ocorrencias": 39,
+      "palavras_chave": [
+        "run",
+        "running",
+        "correr",
+        "walk",
+        "walking",
+        "andar",
+        "move",
+        "moving",
+        "movimento",
+        "shake",
+        "balanca",
+        "jump",
+        "pular",
+        "energia",
+        "energy"
+      ],
+      "exemplos": [
+        "Andar com fé — Gilberto Gil",
+        "Running — Valuence INFINITIES, TOMOYASTONE",
+        "Rugged Walk — The Rugged Nuggets",
+        "Walking the Dog - Mono — Rufus Thomas",
+        "Shake Your Body (Down to the Ground) - 7\" Version — The Jacksons"
+      ]
+    },
+    {
+      "tema": "noite e lua",
+      "ocorrencias": 38,
+      "palavras_chave": [
+        "night",
+        "nights",
+        "noite",
+        "noche",
+        "midnight",
+        "lua",
+        "moon",
+        "lunar",
+        "estrela",
+        "estrelas",
+        "star",
+        "stars"
+      ],
+      "exemplos": [
+        "In The Night Time — The Cold Stares",
+        "Sábado à Noite — Seu Jorge",
+        "Reggae Night — Jimmy Cliff",
+        "Starry Nights — Adrian Quesada, Neal Francis",
+        "One Night [Mixed] — Kasango, Bobbi Fallon"
+      ]
+    },
+    {
+      "tema": "vida",
+      "ocorrencias": 38,
+      "palavras_chave": [
+        "life",
+        "vida",
+        "viver",
+        "alive",
+        "vivir",
+        "living"
+      ],
+      "exemplos": [
+        "A Vida Em Seus Métodos Diz Calma — Di Melo",
+        "Do Jeito Que A Vida Quer — Benito Di Paula",
+        "Última Vida Submarina — Giovani Cidreira",
+        "Life's Been Good — Joe Walsh",
+        "Life from Below — Polyrhythmics"
+      ]
+    },
+    {
+      "tema": "dinheiro e poder",
+      "ocorrencias": 32,
+      "palavras_chave": [
+        "money",
+        "dinheiro",
+        "gold",
+        "ouro",
+        "king",
+        "rei",
+        "rainha",
+        "power",
+        "poder",
+        "rich",
+        "rico",
+        "riqueza"
+      ],
+      "exemplos": [
+        "Rich Man Poor Man — The Gladiators",
+        "Cai o Rei — Caloi10",
+        "A Rainha do Sistema — Totonho E Os Cabra",
+        "Money Music — Surprise Chef",
+        "King Charles — The Budos Band"
+      ]
+    },
+    {
+      "tema": "corpo e sentidos",
+      "ocorrencias": 30,
+      "palavras_chave": [
+        "olhos",
+        "olho",
+        "eyes",
+        "eye",
+        "corpo",
+        "body",
+        "maos",
+        "mao",
+        "hands",
+        "hand",
+        "boca",
+        "mouth",
+        "pele",
+        "skin",
+        "cabelo",
+        "hair",
+        "sangue",
+        "blood"
+      ],
+      "exemplos": [
+        "Cabelo De Milho — Sivuca",
+        "Olhos Coloridos — Sandra Sá",
+        "Shake Your Body (Down to the Ground) - 7\" Version — The Jacksons",
+        "Olho por Olho — Beth Carvalho",
+        "Corpo e Canção — Letícia Fialho"
+      ]
+    },
+    {
+      "tema": "festa e dança",
+      "ocorrencias": 30,
+      "palavras_chave": [
+        "dance",
+        "dancing",
+        "danca",
+        "dancar",
+        "festa",
+        "party",
+        "boogie",
+        "groove",
+        "baila",
+        "baile",
+        "carnaval"
+      ],
+      "exemplos": [
+        "Sal’s Groove — Tanhai Collective",
+        "Dança Diferente — Maglore",
+        "Dance Reggae — Edson Gomes",
+        "Festa — Maria Bethânia",
+        "Groove Arrastado — Sambaiana, Ju Moraes, Marília Sodré, Grace Profeta, Lalá Evangelista, Rayra Mayara, Marcinha BB"
+      ]
+    },
+    {
+      "tema": "animais",
+      "ocorrencias": 23,
+      "palavras_chave": [
+        "dog",
+        "cachorro",
+        "cat",
+        "gato",
+        "bird",
+        "passaro",
+        "lion",
+        "leao",
+        "snake",
+        "cobra",
+        "fish",
+        "peixe",
+        "cavalo",
+        "horse",
+        "borboleta"
+      ],
+      "exemplos": [
+        "Walking the Dog - Mono — Rufus Thomas",
+        "Leão do Norte — Lenine, Marcos Suzano",
+        "Llew the Lion — Huw Marc Bennett",
+        "The Bird Wave — Jimmy McGriff",
+        "The Bird — Jimmy McGriff"
+      ]
+    },
+    {
+      "tema": "dor, medo e solidão",
+      "ocorrencias": 23,
+      "palavras_chave": [
+        "pain",
+        "dor",
+        "medo",
+        "fear",
+        "sad",
+        "triste",
+        "tears",
+        "lagrima",
+        "lagrimas",
+        "cry",
+        "crying",
+        "chorar",
+        "alone",
+        "sozinho",
+        "sozinha",
+        "solidao",
+        "lonely",
+        "hurt",
+        "sofrimento"
+      ],
+      "exemplos": [
+        "No More Tears — Ozzy Osbourne",
+        "World Alone — Tony Iommi, Jorn",
+        "Sem Medo Nem Esperança — Gal Costa",
+        "Cada Lágrima — Tom Ribeira",
+        "I've Got To Travel Alone — Tiwayo"
+      ]
+    },
+    {
+      "tema": "cidade e rua",
+      "ocorrencias": 22,
+      "palavras_chave": [
+        "city",
+        "cidade",
+        "rua",
+        "street",
+        "streets",
+        "town",
+        "urbano",
+        "urban",
+        "bairro"
+      ],
+      "exemplos": [
+        "Town Meeting (prod. by STUTS) — Alfred Beach Sandal",
+        "Inner City Blues — Sly Dunbar",
+        "Naquela Rua — Vinda",
+        "Theme From 'abbadesse's Street' — Soulstance",
+        "Horsepower For The Streets — Jonathan Jeremiah"
+      ]
+    },
+    {
+      "tema": "fogo e calor",
+      "ocorrencias": 22,
+      "palavras_chave": [
+        "fire",
+        "fogo",
+        "flame",
+        "burn",
+        "burning",
+        "queima",
+        "hot",
+        "calor",
+        "quente"
+      ],
+      "exemplos": [
+        "Walk Through Fire — Yannis & The Yaw, Tony Allen, Yannis",
+        "Hot Music — Elements Of Life",
+        "Hot Dog — Lou Donaldson",
+        "Quiet Fire — Dave Stapleton",
+        "No Time to Burn — Black Heat"
+      ]
+    },
+    {
+      "tema": "mundo",
+      "ocorrencias": 19,
+      "palavras_chave": [
+        "world",
+        "mundo",
+        "mundial"
+      ],
+      "exemplos": [
+        "World Alone — Tony Iommi, Jorn",
+        "A Mulher Mais Bonita do Mundo — Tião Carvalho",
+        "The World Is A Ghetto — War",
+        "Hollywood's World — DJ Hollywood",
+        "O Mundo é Nosso — Djonga, Coyote Beatz, BK"
+      ]
+    },
+    {
+      "tema": "morte",
+      "ocorrencias": 16,
+      "palavras_chave": [
+        "death",
+        "dead",
+        "morte",
+        "morto",
+        "morta",
+        "die",
+        "dying",
+        "morrer",
+        "kill",
+        "killed"
+      ],
+      "exemplos": [
+        "Quiet Man Is Dead Man — The Daktaris",
+        "Freddie's Dead — Jazz Soul Seven, Terri Lyne Carrington, Russ Ferrante, Master Henry Gibson, Bob Hurst, Wallace Roney, Phil Upchurch, Ernie Watts",
+        "Fear Death by Water — Sixty Watt Shaman",
+        "Dead Ending — Cobra Thief",
+        "Superman's Dead — Our Lady Peace"
+      ]
+    },
+    {
+      "tema": "família",
+      "ocorrencias": 15,
+      "palavras_chave": [
+        "mama",
+        "mother",
+        "mae",
+        "pai",
+        "father",
+        "filho",
+        "filha",
+        "familia",
+        "family",
+        "brother",
+        "sister",
+        "irmao",
+        "irma",
+        "filhos"
+      ],
+      "exemplos": [
+        "Mama África — Chico César",
+        "Filhos de Ogum — MC Ralph, Emicida, Kene Konaman",
+        "A Mother (For Your Mind) — The Herbaliser",
+        "Mama Done — Zara McFarlane",
+        "Filho Prestativo — Ca$hline, 2ZDinizz, Vici"
+      ]
+    },
+    {
+      "tema": "liberdade",
+      "ocorrencias": 15,
+      "palavras_chave": [
+        "free",
+        "freedom",
+        "liberdade",
+        "livre",
+        "libre",
+        "libertacao"
+      ],
+      "exemplos": [
+        "Free Time — Sven Wunder, Drumetrics",
+        "Libertação — Elza Soares, BaianaSystem, Virgínia Rodrigues",
+        "Ponta de Lança (Verso Livre) — Rincon Sapiência",
+        "Livin' Free (Soundtrack Mix) — Small World",
+        "Freedom Chain — Zara McFarlane"
+      ]
+    },
+    {
+      "tema": "alegria",
+      "ocorrencias": 14,
+      "palavras_chave": [
+        "happy",
+        "feliz",
+        "alegria",
+        "joy",
+        "joyful",
+        "smile",
+        "sorriso",
+        "rir",
+        "riso"
+      ],
+      "exemplos": [
+        "De alegria raiou o dia — Carlos Dafé",
+        "Happy Days — Beachwax",
+        "Happy Man — Jungle",
+        "Eu Mereço Ser Feliz - Ao Vivo — Mumuzinho",
+        "Sorriso Dela / Não Tem Pra Ninguém — Erasmo Carlos, Rael"
+      ]
+    },
+    {
+      "tema": "sonho",
+      "ocorrencias": 10,
+      "palavras_chave": [
+        "dream",
+        "dreams",
+        "sonho",
+        "sonhos",
+        "sonhar",
+        "dreaming"
+      ],
+      "exemplos": [
+        "Sonho Bom — Gram",
+        "A Cor do Meu Sonho — Curió Curió",
+        "Ghibli's Dream — SHOLTO",
+        "Sapphire Dreams — Greg Foat",
+        "LSD Lindo Sonho Delirante — Fábio"
+      ]
+    },
+    {
+      "tema": "paz",
+      "ocorrencias": 8,
+      "palavras_chave": [
+        "peace",
+        "paz",
+        "peaceful",
+        "pacifico"
+      ],
+      "exemplos": [
+        "Peace Of Mind — S.O.U.L.",
+        "Measly Peace — Magic In Threes, Charles Ray, Troy Atkins",
+        "Minha alma (A paz que eu não quero) — O Rappa",
+        "Measly Peace — Magic In Threes",
+        "Deixa o Meu Cabelo Em Paz — Osvaldo Nunes, The Pop's"
+      ]
+    },
+    {
+      "tema": "coração",
+      "ocorrencias": 6,
+      "palavras_chave": [
+        "heart",
+        "hearts",
+        "coracao",
+        "corazon"
+      ],
+      "exemplos": [
+        "Cantar Com o Coração — Carlos Dafé, Mc Marechal",
+        "Closer To The Heart — Rush",
+        "Coração Melão — Iuna Falcão, Núbia",
+        "Heart Like Rome — SMSKARA",
+        "Trippin' on a Hole in a Paper Heart — Stone Temple Pilots"
+      ]
+    },
+    {
+      "tema": "protesto e resistência",
+      "ocorrencias": 6,
+      "palavras_chave": [
+        "revolution",
+        "revolucao",
+        "luta",
+        "lutar",
+        "fight",
+        "fighting",
+        "guerra",
+        "war",
+        "resistencia",
+        "protesto",
+        "protest",
+        "povo",
+        "rebel",
+        "rebelde",
+        "justica",
+        "justice",
+        "opressao",
+        "oppression",
+        "escravidao",
+        "racismo",
+        "sistema"
+      ],
+      "exemplos": [
+        "War Pigs - Charity Version — Judas Priest, Ozzy Osbourne",
+        "A Rainha do Sistema — Totonho E Os Cabra",
+        "Tired of Fighting — Menahan Street Band",
+        "The Revolution Will Not Be Televised — Gil Scott-Heron",
+        "Tambor da Justiça — Gaspar Z'África, Tambores do Mundo"
+      ]
+    },
+    {
+      "tema": "saudade e distância",
+      "ocorrencias": 6,
+      "palavras_chave": [
+        "saudade",
+        "miss",
+        "missing",
+        "longing",
+        "lembranca",
+        "ausencia",
+        "falta",
+        "longe",
+        "distancia",
+        "distance",
+        "goodbye",
+        "adeus",
+        "espera",
+        "esperando",
+        "separacao"
+      ],
+      "exemplos": [
+        "Bem Longe do Fim — Tassia Reis",
+        "Long Distance Call — Skalpel",
+        "Last Goodbye — Jeff Buckley",
+        "A Espera — Declinium",
+        "Esperando na janela — Gilberto Gil"
+      ]
+    }
+  ],
+  "observacao": "temas inferidos dos títulos, não das letras completas; palavras ambíguas (ex.: soul como gênero, vivo em “ao vivo”, chama como verbo) foram evitadas como palavras-chave para reduzir falsos positivos"
+}

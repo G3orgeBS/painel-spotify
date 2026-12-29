@@ -1,14 +1,3 @@
-﻿album,artista,lancamento,ano,faixas,duracao_min,spotify_url,spotify_uri
-Shine in Dub,Mo'Kalamity,2026-11-27,2026,10,45.3,https://open.spotify.com/album/5npXoZmADUXZkWOrMKJt0s?si=_34FgkfTRLGvSQIP9i0K_Q,spotify:album:5npXoZmADUXZkWOrMKJt0s
-"O Que Separa Os Homens dos Meninos, Vol. 2",Sant,2026-09-16,2026,11,34.0,https://open.spotify.com/album/0uSQmtWJKYpucN9ZZNp8CK?si=HKDB2m5XTm-f-z70JPPuyQ,spotify:album:0uSQmtWJKYpucN9ZZNp8CK
-Afrique Victime,Mdou Moctar,2021-05-21,2021,9,41.4,https://open.spotify.com/album/3ZZMK1Hd8E9Uzj1Tycdlf2?si=GxGINuWSQa-C2hBiHiAaqg,spotify:album:3ZZMK1Hd8E9Uzj1Tycdlf2
-Correnteza,Thiago Elniño,,,11,42.3,https://open.spotify.com/album/64JxvFnMhZeFLtNXcE32FZ?si=C0NJGerxRay9TtGCSeOWtw,spotify:album:64JxvFnMhZeFLtNXcE32FZ
-TILDE,Zeñel,2024-11-15,2024,6,36.6,https://open.spotify.com/album/1laSUTPo0E4N5XkVOJMRje?si=lJaPw1hmRoKrpdUJCzBKjA,spotify:album:1laSUTPo0E4N5XkVOJMRje
-Almost Home,Ghost Hounds,2025-03-21,2025,11,38.5,https://open.spotify.com/album/0oSRAV11bGT9ymZKpcwUK0?si=qvwGphXeSyOkFXmG0vI4mg,spotify:album:0oSRAV11bGT9ymZKpcwUK0
-"Por Favor, Vá Embora!",Bispo,2024-12-13,2024,1,3.4,https://open.spotify.com/album/5zvoY1fMmhwuJRpztzIKOR?si=JnF2D7qkSfOv6THI83SCvQ,spotify:album:5zvoY1fMmhwuJRpztzIKOR
-Ensaio Vivo,Jack Doido,2024-06-14,2024,9,37.2,https://open.spotify.com/album/65KyfWzCRKmBwy6krUsFAR?si=fWbLXcfpT8WujKrn73JgRA,spotify:album:65KyfWzCRKmBwy6krUsFAR
-Caminho,Jack Doido,2023-12-22,2023,4,16.2,https://open.spotify.com/album/5bPkB8LIGidXBWcPzbIp3x?si=TndcKs7yQ-ON-AS5GSVluw,spotify:album:5bPkB8LIGidXBWcPzbIp3x
-Shook (Deluxe Edition),Algiers,2023-10-03,2023,23,82.7,https://open.spotify.com/album/46nRLqyfZYwOa3s2fJQloi?si=iPAumXtIQXeW5wd2Alwb2w,spotify:album:46nRLqyfZYwOa3s2fJQloi
-HARD,SOPHIE,2015-11-27,2015,1,2.9,https://open.spotify.com/album/31RJ9csO8VQw97ZgHGIL0M?si=ir4McE5qSnKs1ABxREX-kA,spotify:album:31RJ9csO8VQw97ZgHGIL0M
-UK GRIM,Sleaford Mods,2023-03-10,2023,14,48.4,https://open.spotify.com/album/5CsLGo6H7h3de8VoSCiaD0?si=aFfqB_8fQd-YIctGqy6Ekg,spotify:album:5CsLGo6H7h3de8VoSCiaD0
-Colossus,Lo-Pan,,,10,42.3,https://open.spotify.com/album/0VuyYZvgu0sNG0RGssA0sF?si=gOm1IzpvRD-LwRGAGZWmoQ,spotify:album:0VuyYZvgu0sNG0RGssA0sF
+album,artista,lancamento,ano,faixas,duracao_min,spotify_url,spotify_uri
+Álbum Exemplo Um,Artista Exemplo A,2026-01-15,2026,10,42.0,https://example.invalid/album-exemplo-1,spotify:album:EXEMPLO00000000000001
+Álbum Exemplo Dois,Artista Exemplo B,2025-06-20,2025,8,35.5,https://example.invalid/album-exemplo-2,spotify:album:EXEMPLO00000000000002

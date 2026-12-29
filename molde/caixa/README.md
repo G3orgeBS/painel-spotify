@@ -2,7 +2,7 @@
 
 Extraído de `teste-extrato/template-v3.html` (página de teste) para encaixar na aba
 **Meu 2026** do painel. **Não publicado**; oficial/privado não foram tocados.
-Dados e textos aprovados mantidos exatamente (extrato R$ 0,15/hora, 12 signos, mapa com
+Dados e textos aprovados mantidos exatamente (extrato R$ 0,19/hora, 12 signos, mapa com
 bandeiras grandes + nome do país, semana, pulos, underground, BPM, cartão compartilhável).
 Fora do módulo: piano/`toca`, CTA final, header e nav da página de teste.
 
@@ -27,13 +27,7 @@ Internos, todos prefixados `cb-`: `cb-convBtns`, `cb-convBox`, `cb-monthRange`,
 
 ## Como usar (build + init)
 
-1. Build substitui os placeholders, como no `gerar-v3.py`:
-   - `__COVERS__` em `caixa.js` → objeto chave→dataURI das capas (mesmas 43 chaves do
-     `gerar-v3.py`: ozric, gil, bcc, purple, joanne, mmw, sabbath, siena, matthew, crowes,
-     whipping, creepin, extra, keepit, vintage, maiden, ark, mirrors, amorica, electric,
-     rush, temperance, stones, gary, criolo, brant, bruce, jack, luiz, greta, pantera,
-     dream, froid, aerosmith, newselph, cordel, seujorge, dimelo, baiana, goodbye, magic,
-     bach, maglore).
+1. Build substitui os placeholders, como no capas de exemplo: exemplo-a, exemplo-b.
    - `__LOGO__` em `caixa.html` → base64 do logo (sem prefixo), no `<img id="cb-logo" hidden>`
      dentro da seção do cartão (era o header da página de teste; o canvas do cartão lê daí).
 2. Inserir `caixa.html` na aba, incluir `caixa.css` e `caixa.js` uma vez.

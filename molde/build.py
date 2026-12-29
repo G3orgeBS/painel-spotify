@@ -3,9 +3,9 @@
 
 Uso:
   python3 build.py --extrair-base   # (re)gera base/template.html e
-                                    # clientes/george/dados.json a partir do
+                                    # clientes/exemplo/dados.json a partir do
                                     # oficial atual cloudflare/index.html
-  python3 build.py george           # gera saida/george/index.html + zip
+  python3 build.py exemplo           # gera saida/george/index.html + zip
   python3 build.py --todos          # regenera todos os clientes
 
 Molde (desenho/quadros/interações) fica em base/ + caixa/ + player/ +
@@ -21,15 +21,7 @@ ROOT = BASE.parent                                       # spotify-painel/
 VERSION = (BASE / "VERSION").read_text().strip()
 
 COVERS = {
- 'ozric':'artista-ozric-tentacles.jpg','gil':'artista-gilberto-gil.jpg','bcc':'artista-black-country-communion.jpg',
- 'purple':'artista-deep-purple.jpg','joanne':'artista-joanne-shaw-taylor.jpg','mmw':'artista-medeski-martin-wood.jpg',
- 'sabbath':'artista-black-sabbath.jpg','siena':'artista-siena-root.jpg','matthew':'artista-matthew-scott.jpg',
- 'crowes':'artista-the-black-crowes.jpg','whipping':'faixa-whipping-post-allman-brothers-band.jpg',
- 'creepin':'faixa-creepin-joanne-shaw-taylor.jpg','extra':'album-extra-gilberto-gil.jpg','keepit':'album-keep-it-hid-dan-auerbach.jpg',
- 'vintage':'artista-the-vintage-caravan.jpg','maiden':'artista-iron-maiden.jpg','ark':'album-burn-the-sun-ark.jpg',
- 'mirrors':'album-mirrors-matthew-scott.jpg','amorica':'album-amorica-the-black-crowes.jpg',
- 'electric':'artista-electric-mary.jpg','rush':'artista-rush.jpg','temperance':'artista-the-temperance-movement.jpg','stones':'artista-the-rolling-stones.jpg','gary':'artista-gary-clark-jr.jpg','criolo':'artista-criolo.jpg',
- 'brant':'artista-brant-bjork.jpg','bruce':'artista-bruce-dickinson.jpg','jack':'artista-jack-doido.jpg','luiz':'artista-luiz-caldas.jpg','greta':'artista-greta-van-fleet.jpg','pantera':'artista-black-pantera.jpg','dream':'artista-dream-theater.jpg','froid':'artista-froid.jpg','aerosmith':'artista-aerosmith.jpg','newselph':'artista-newselph.jpg','cordel':'artista-cordel-do-fogo-encantado.jpg','seujorge':'artista-seu-jorge.jpg','dimelo':'artista-di-melo.jpg','baiana':'artista-baianasystem.jpg','goodbye':'artista-goodbye-june.jpg','magic':'artista-magic-in-threes.jpg','bach':'artista-johann-sebastian-bach.jpg','maglore':'artista-maglore.jpg',
+ 'exemplo-a':'artista-exemplo-a.jpg','exemplo-b':'artista-exemplo-b.jpg',
 }
 
 def covers_js():
@@ -57,7 +49,7 @@ def extrair_base():
     (BASE / "base" / "template.html").write_text(tpl, encoding="utf-8")
     dados = BASE / "clientes" / "george" / "dados.json"
     dados.write_text(payload, encoding="utf-8")
-    print(f"base/template.html {len(tpl)} bytes · clientes/george/dados.json {len(payload)} bytes")
+    print(f"base/template.html {len(tpl)} bytes · clientes/exemplo/dados.json {len(payload)} bytes")
 
 def read(p):
     p = BASE / p

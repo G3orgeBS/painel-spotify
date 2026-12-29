@@ -1,10 +1,10 @@
 {
   "caixa_preta": true,
-  "guia_url": "https://guia-painel-spotify.pages.dev",
-  "instagram": "g3orge_barros",
-  "nome": "G3orge Barros",
+  "guia_url": "https://example.invalid/guia",
+  "instagram": "pessoa_exemplo",
+  "nome": "Pessoa Exemplo",
   "player_previa": true,
-  "projeto_cloudflare": "painel-spotify-g3orge",
-  "slug": "george",
-  "url": "https://painel-spotify-g3orge.pages.dev"
+  "projeto_cloudflare": "painel-exemplo",
+  "slug": "exemplo",
+  "url": "https://example.invalid/painel-exemplo"
 }

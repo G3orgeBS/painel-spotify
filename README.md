@@ -1,13 +1,13 @@
-# Painel Spotify — a caixa-preta dos meus ouvidos
+# Painel Spotify — a caixa-preta dos seus ouvidos
 
 Eu não fiz uma retrospectiva. Eu abri a caixa-preta do meu ouvido.
 
-Este é o painel que construí para enxergar o que eu realmente escuto no
+Este é o painel que construí para enxergar o que uma pessoa realmente escuta no
 Spotify ao longo do ano — não o resumo que a plataforma entrega em
 dezembro, mas o ano inteiro, mês a mês, com muito mais detalhe. O Spotify
 te conta no fim. Eu te mostro durante, e com mais detalhes.
 
-**Painel no ar:** https://painel-spotify-g3orge.pages.dev
+**Aviso:** este repositório público contém somente código e **dados fictícios de exemplo** (Pessoa Exemplo). Nenhum dado real de escuta, extrato, horóscopo ou playlist pessoal fica aqui.
 
 ## O que o painel mostra
 
@@ -90,5 +90,4 @@ pronto para publicar. O build não publica nada sozinho.
 
 ## Autor
 
-George Barros — economista, músico (G3orge Barros) e o ouvido por trás
-desses dados.
+George Barros — economista e músico (G3orge Barros). Os dados exibidos neste repo são fictícios de exemplo.

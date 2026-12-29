@@ -175,8 +175,8 @@ head_css_body = head_css_body.replace(
     'Os gráficos de 2026 usam o histórico oficial; os de gênero, sentimento, tonalidade e temas usam a biblioteca/playlists e o ReccoBeats — a fonte está rotulada em cada cartão.',
     'Os gráficos de 2026 usam o histórico oficial; os de gênero, sentimento, tonalidade e temas usam a biblioteca/playlists e o ReccoBeats — a fonte está rotulada em cada cartão. Gênero pesquisado para os 92 artistas do recorte (92/92, com fontes); relevância é score relativo ao recorte (40% minutos + 25% plays + 20% presença nas playlists + 15% ouvintes mensais, escala logarítmica; sem ouvintes, o peso é redistribuído e marcado “parcial”). Fotos e capas são imagens reais validadas por correspondência exata (123/124 no universo principal); homônimo ou dúvida fica com iniciais — nunca foto errada (ARK segue sem imagem validada).')
 head_css_body = head_css_body.replace(
-    'Fontes: histórico ampliado do Spotify (conta do George), biblioteca/playlists de 15/12/2026 e ReccoBeats.',
-    'Fontes: histórico ampliado do Spotify (conta do George), biblioteca/playlists de 15/12/2026, ReccoBeats, gênero/bio pesquisados com fontes e imagens validadas (Spotify/Deezer/Wikipedia por correspondência exata).')
+    'Fontes: histórico ampliado do Spotify (conta da Pessoa Exemplo), biblioteca/playlists de 15/12/2026 e ReccoBeats.',
+    'Fontes: histórico ampliado do Spotify (conta da Pessoa Exemplo), biblioteca/playlists de 15/12/2026, ReccoBeats, gênero/bio pesquisados com fontes e imagens validadas (Spotify/Deezer/Wikipedia por correspondência exata).')
 
 # ---------- patches no JS ----------
 def rep(old, new, n=1):
@@ -393,7 +393,7 @@ function renderTide(){
 function renderSearch(q){
  var box=document.getElementById("buscaResultados");if(!box)return;
  q=norm(q||"");
- if(q.length<2){box.innerHTML='<p class="hint">Digite pelo menos 2 letras. Experimente “Ozric”, “Creepin” ou “Reckless”.</p>';return}
+ if(q.length<2){box.innerHTML='<p class="hint">Digite pelo menos 2 letras. Experimente “Artista Exemplo A”, “Faixa Exemplo Um” ou “Faixa Exemplo Dois”.</p>';return}
  var ra=EX.artistas.filter(function(a){return norm(a.artista).indexOf(q)>=0}).slice(0,5);
  var rt=EX.faixas.filter(function(t){return norm(t.faixa+" "+t.artista).indexOf(q)>=0}).slice(0,5);
  var ral=EX.albuns.filter(function(al){return norm(al.album+" "+al.artista).indexOf(q)>=0}).slice(0,5);
@@ -635,7 +635,7 @@ function secAno(){
  '<button class="clearbtn" data-artist="'+esc(topArt.artista)+'">Abrir ficha de '+esc(topArt.artista)+'</button>'+
  '<button class="clearbtn" data-trackname="'+esc(topFaixa.faixa)+'" data-trackartist="'+esc(topFaixa.artista)+'">Abrir ficha de “'+esc(topFaixa.faixa)+'”</button>'+
  '<p class="fonte">Fonte: histórico oficial de 2026 (só música, minutos brutos sem teto); gênero dos 92 artistas do recorte.</p></div>'+
- card("Corrida dos artistas","O ranking se reorganiza animado quando você alterna o critério. Em minutos manda o Ozric; em plays, a Joanne Shaw Taylor passa na frente. Toque num artista para abrir a ficha.",
+ card("Corrida dos artistas","O ranking se reorganiza animado quando você alterna o critério. Em minutos manda o Artista Exemplo A; em plays, a Artista Exemplo C passa na frente. Toque num artista para abrir a ficha.",
   '<div class="seg" id="tg3"><button data-k="minutos">Minutos</button><button data-k="plays">Plays</button></div><div class="gx-race" id="race"></div>',FONTE_HIST)+
  card("A maré do ano","Curva suave das horas por mês. Arraste o dedo sobre ela: o ponto acompanha e mostra o valor, igual gráfico de bolsa.",
   '<svg class="gx-scrub" id="g6area" viewBox="0 0 360 200" role="img" aria-label="Horas ouvidas por mês em 2026"></svg><div class="detail gx-detail" id="g6det">Arraste o dedo na curva 👆</div>',FONTE_HIST)+
@@ -658,7 +658,7 @@ function secAno(){
    return '<div class="row" style="cursor:default"><span class="mid"><span class="t">'+esc(p[0])+'</span><span class="bar"><i style="width:'+(p[1]/maxP*100)+'%"></i></span></span><span class="num"><b>'+fmt(p[1])+"</b><span>plays</span></span></div>"}).join("")+
  '<p class="hint" style="margin-top:12px">Offline em '+fmt(H.offline)+" plays.</p>"+
  '<p class="fonte">'+FONTE_HIST+"</p></div>"+
- '<div class="card"><h2>Curiosidades do ano</h2><p class="body">Duas maratonas: “Extra”, do Gilberto Gil, tocou <b>639,5 minutos</b> numa tacada em 17/07; “Where You Been”, do Matthew Scott, <b>569,2 minutos</b> em 17/10. Entram integrais nos rankings — escutou, contou.</p></div>';
+ '<div class="card"><h2>Curiosidades do ano</h2><p class="body">Duas maratonas: “Extra”, do Artista Exemplo B, tocou <b>639,5 minutos</b> numa tacada em 17/07; “Where You Been”, do Artista Exemplo D, <b>569,2 minutos</b> em 17/10. Entram integrais nos rankings — escutou, contou.</p></div>';
 }
 '''
 replace_func('secAno', SEC_ANO)

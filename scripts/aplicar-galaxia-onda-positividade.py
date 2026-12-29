@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aplica escolhas de George (23/12/2026 18:16): galáxia de temas (8),
+"""Aplica escolhas de Pessoa Exemplo (23/12/2026 18:16): galáxia de temas (8),
 onda explorável de intensidade (5) e Valence->Positividade.
 Transforma cloudflare/index.html no lugar, com backup v3. Sem deploy."""
 import os, shutil, zipfile, hashlib

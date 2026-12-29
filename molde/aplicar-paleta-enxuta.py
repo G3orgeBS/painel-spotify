@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paleta enxuta aprovada por George (29/12/2026) — aplicação auditável.
+"""Paleta enxuta aprovada pelo autor (29/12/2026) — aplicação auditável.
 
 Preto Caixa #0B0A10 + Marfim #F5EFE3 em ~90% da tela; Dourado Âmbar
 #E3A72F só em número-herói, seleção e CTA; violeta não aparece como cor

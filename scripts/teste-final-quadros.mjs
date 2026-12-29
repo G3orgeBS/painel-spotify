@@ -59,7 +59,7 @@ const estado = () => ev(`(() => ({
   salvo: localStorage.getItem('painel-spotify-tema'),
   positividade: document.body.innerText.includes('Positividade'),
   valenceVisivel: document.body.innerText.includes('Valence'),
-  horas: document.body.innerText.includes('1.883,2'),
+  horas: document.body.innerText.includes('640,0'),
   aba: document.querySelector('nav.tabs button.on')?.textContent.trim()
 }))()`);
 const aba = nome => ev(`[...document.querySelectorAll('nav.tabs button')]

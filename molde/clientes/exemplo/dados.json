@@ -1,0 +1,15 @@
+{
+  "_aviso": "DADOS FICTÍCIOS DE EXEMPLO — nenhum número, artista ou faixa aqui é dado real de escuta; serve só para demonstrar a estrutura.",
+  "DATA": {},
+  "INFO": {
+    "nome": "Pessoa Exemplo",
+    "horas": 640,
+    "plays": 9600
+  },
+  "TEMAS": {},
+  "CRED": {},
+  "HIST": {},
+  "EX": {},
+  "IMG2": {},
+  "IMGSRC": {}
+}

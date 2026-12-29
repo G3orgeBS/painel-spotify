@@ -116,7 +116,7 @@ body.claro .gx-eq button{background:linear-gradient(180deg,#c9b995,#8a7d68)}
 body.claro .gx-ring .gx-fgc{stroke:#8a7d68}
 body.claro .seg button.on,body.claro .chiprow button.on{color:#1b1620}
 /* Caixa Preta: barras marfim/taupe, fim de semana em dourado.
-   Coração do BPM vermelho de verdade (pedido de George, 29/12/2026):
+   Coração do BPM vermelho de verdade (pedido de Pessoa Exemplo, 29/12/2026):
    exceção pontual à paleta enxuta, como o verde do Spotify. */
 #caixaPreta .bar-fill{background:linear-gradient(90deg,#8a7d68,#e8dfc8)}
 #caixaPreta .wk i{background:linear-gradient(180deg,#e8dfc8,#8a7d68)}

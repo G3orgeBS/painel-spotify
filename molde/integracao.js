@@ -48,8 +48,8 @@
   function heroExtrato() {
     return '<div class="cb-hero">' +
       '<div class="cb-lab">Caixa Preta Sonora</div>' +
-      '<div class="cb-big">Meu ano custou <b>15 centavos por hora</b></div>' +
-      '<p class="cb-sub">Paguei R$ 286,80 de Premium e ouvi 1.883,2 horas: <b>R$ 0,15 por hora</b>, R$ 1,01 por dia ouvido. E os artistas receberam mais do que eu paguei — saldo positivo pra música.</p>' +
+      '<div class="cb-big">Meu ano custou <b>19 centavos por hora</b></div>' +
+      '<p class="cb-sub">Paguei R$ 120,00 de Premium e ouvi 640,0 horas: <b>R$ 0,19 por hora</b>, R$ 0,33 por dia ouvido. E os artistas receberam mais do que eu paguei — saldo positivo pra música.</p>' +
       '<div class="cb-atalhos">' +
       atalho("cb-extrato", "cb-a-extrato", ICO.extrato, "Extrato completo", "a conta do ano") +
       atalho("cb-horoscopo", "cb-a-signos", ICO.signos, "Horóscopo dos signos", "12 signos, meu som") +

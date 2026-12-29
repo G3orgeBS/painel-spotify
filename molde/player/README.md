@@ -29,12 +29,12 @@ nos arquivos locais (ver `cobertura.json`). O embed só precisa do ID da faixa.
 
 ```html
 <button type="button" class="preview-play-btn"
-        data-preview-id="6Aag6dVH7JZtS8VkvGmofm"
-        data-preview-title="Creepin'"
-        data-preview-artist="Joanne Shaw Taylor"
+        data-preview-id="EXEMPLO00000000000001"
+        data-preview-title="Faixa Exemplo Um"
+        data-preview-artist="Artista Exemplo C"
         data-preview-cover="https://…/capa.jpg"
-        aria-label="Ouvir prévia de Creepin'"></button>
-<a href="https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm"
+        aria-label="Ouvir prévia de Faixa Exemplo Um"></button>
+<a href="https://open.spotify.com/track/EXEMPLO00000000000001"
    target="_blank" rel="noopener">Ouvir no Spotify</a>
 ```
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""FINAL aprovada por George em 28/12/2026: filtro (funil) no canto superior
+"""FINAL aprovada pelo autor em 28/12/2026: filtro (funil) no canto superior
 direito + sentimento das faixas duplicado no Início (mantém em Sons).
 Mesma camada do exemplo aprovado, sem selo EXEMPLO. Não publica."""
 import hashlib, pathlib, shutil, zipfile

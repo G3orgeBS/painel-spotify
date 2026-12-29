@@ -35,7 +35,7 @@ molde/
 
 ```bash
 cd ~/workspace/spotify-painel/molde
-python3 build.py george
+python3 build.py exemplo
 ```
 
 Gera `saida/george/index.html` e `saida/george/painel-spotify-george.zip`.
@@ -49,17 +49,17 @@ Publicar = subir esse zip no projeto Cloudflare do cliente
 2. Suba a versão em `VERSION`.
 3. `python3 build.py --todos`
 4. Republique o zip de cada cliente no projeto dele (mesmo link; o cliente
-   só vê que melhorou). Experimental fica só no George até aprovar: monte
-   só o dele (`build.py george`) e não rode `--todos`.
+   só vê que melhorou). Experimental fica só na Pessoa Exemplo até aprovar: monte
+   só o dele (`build.py exemplo`) e não rode `--todos`.
 
 ## Cliente novo
 
 1. Gere o payload P dele (histórico ampliado + biblioteca, mesmo formato do
-   George) e salve em `clientes/<slug>/dados.json`.
+   Pessoa Exemplo) e salve em `clientes/<slug>/dados.json`.
 2. Crie `clientes/<slug>/config.json` (slug, nome, projeto, URL).
 3. Regenere os números da Caixa Preta para os dados dele (extrato, signos,
    mapa, semana, pulos, underground, BPM, cartão) — hoje `caixa/` carrega os
-   textos/números do George; é a camada de dados da caixa, a regenerar por
+   textos/números da Pessoa Exemplo; é a camada de dados da caixa, a regenerar por
    cliente antes de ligar `caixa_preta: true` para outra pessoa.
 4. `python3 build.py <slug>` e publique o zip no projeto dele.
 
@@ -71,8 +71,8 @@ Se o oficial (`cloudflare/index.html`) mudar fora do molde:
 python3 build.py --extrair-base
 ```
 
-Regenera `base/template.html` e `clientes/george/dados.json` a partir dele.
-Depois confira o build do George antes de qualquer publicação.
+Regenera `base/template.html` e `clientes/exemplo/dados.json` a partir dele.
+Depois confira o build da Pessoa Exemplo antes de qualquer publicação.
 
 ## Player de prévia — limite honesto
 
@@ -95,7 +95,7 @@ se o app abriu (inferimos por visibility/blur), alguns navegadores embutidos
 (Instagram etc.) podem barrar o esquema `spotify:`, e sem app o fallback pode
 abrir na mesma aba se o popup for barrado.
 
-## Paleta enxuta (v1.2.0, aprovada por George em 29/12/2026)
+## Paleta enxuta (v1.2.0, aprovada pelo autor em 29/12/2026)
 
 Preto Caixa `#0B0A10` + Marfim `#F5EFE3` em ~90% da tela; Dourado Âmbar
 `#E3A72F` só em número-herói, seleção e CTA; violeta não aparece como cor
@@ -110,7 +110,7 @@ favicon/ícone/apple/og dourados. Bandeiras do mapa e capas reais não são
 recoloridas. Transformação auditável em `aplicar-paleta-enxuta.py`;
 backup pré-paleta em `../backup-pre-paleta-1.1.0/`.
 
-## Botão flutuante "Faça o seu!" (v1.3.0, pedido de George em 29/12/2026)
+## Botão flutuante "Faça o seu!" (v1.3.0, pedido de Pessoa Exemplo em 29/12/2026)
 
 Botão dourado flutuante no canto inferior direito (acima da tabbar mobile;
 sobe para cima do player de prévia quando ele abre; encolhe ao rolar para
@@ -125,7 +125,7 @@ no direct não é suportado de forma confiável pela plataforma — o caminho
 honesto é copiar e a pessoa colar. Handle e guia vêm do `config.json` do
 cliente (`instagram`, `guia_url`); sem `instagram`, o botão não aparece.
 
-## Coração vermelho (v1.3.1, pedido de George em 29/12/2026)
+## Coração vermelho (v1.3.1, pedido de Pessoa Exemplo em 29/12/2026)
 
 O coração pulsante da seção "BPM do ano" (`#caixaPreta .heart`, em
 `caixa/caixa.html` + `caixa/caixa.css`, com override em `integracao.css`)

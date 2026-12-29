@@ -1,3 +1,4 @@
+/* DADOS FICTÍCIOS DE EXEMPLO — nenhum número, artista ou faixa aqui é dado real de escuta; serve só para demonstrar a estrutura. */
 /* Caixa Preta Sonora — modulo reutilizavel (extraido de teste-extrato/template-v3.html).
    Sem piano/toca, sem CTA, sem header/nav da pagina de teste.
    Build: substituir o placeholder de capas abaixo (objeto chave->dataURI, como no gerar-v3.py).
@@ -15,15 +16,9 @@ function step(t){const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);el.textConte
 requestAnimationFrame(step)}
 const CDN='https://image-cdn-';
 const keys=[
-{nome:'Sol maior',curto:'Sol',root:'G',minor:false,n:233,track:'“Heroes”',artist:'David Bowie',plays:15,cover:CDN+'fa.spotifycdn.com/image/ab67616d00001e02204f41d52743c6a9efd62985',url:'https://open.spotify.com/track/7Jh1bpe76CNTCgdgAdBw4Z',id:'7Jh1bpe76CNTCgdgAdBw4Z'},
-{nome:'Ré maior',curto:'Ré',root:'D',minor:false,n:220,track:'“É D\u2019Oxum”',artist:'Geronimo Santana',plays:13,cover:CDN+'fa.spotifycdn.com/image/ab67616d00001e02ddd4453fd00465a97030dc29',url:'https://open.spotify.com/track/3ccyAYIzRKl75vpXzhYTlJ',id:'3ccyAYIzRKl75vpXzhYTlJ'},
-{nome:'Dó maior',curto:'Dó',root:'C',minor:false,n:208,track:'“One Day”',artist:'Björk',plays:11,cover:CDN+'ak.spotifycdn.com/image/ab67616d00001e020e4537529239acaa1ef86cae',url:'https://open.spotify.com/track/1k9y7iGRJvg5Kdvd94SGTi',id:'1k9y7iGRJvg5Kdvd94SGTi'},
-{nome:'Lá maior',curto:'Lá',root:'A',minor:false,n:167,track:'“Tom Sawyer”',artist:'Rush',plays:12,cover:CDN+'fa.spotifycdn.com/image/ab67616d00001e0272833c1ae3343cbfb4617073',url:'https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D',id:'3QZ7uX97s82HFYSmQUAN1D'},
-{nome:'Fá maior',curto:'Fá',root:'F',minor:false,n:123,track:'“Um Sonho”',artist:'Nação Zumbi',plays:15,cover:CDN+'ak.spotifycdn.com/image/ab67616d00001e0217f98ef78d0b5c159ad785e8',url:'https://open.spotify.com/track/6LD3no7MTmPoyFoBh4UNDX',id:'6LD3no7MTmPoyFoBh4UNDX'},
-{nome:'Si menor',curto:'Si m',root:'B',minor:true,n:155,track:'“6 Minutos”',artist:'Otto e Ilhan Ersahin',plays:11,cover:CDN+'fa.spotifycdn.com/image/ab67616d00001e02068c6bfc789f3bdf210c786c',url:'https://open.spotify.com/track/7HdukeWQLDCLWFHEOUYYR4',id:'7HdukeWQLDCLWFHEOUYYR4'},
-{nome:'Mi menor',curto:'Mi m',root:'E',minor:true,n:142,track:'“I\u2019m Broke”',artist:'Black Joe Lewis & The Honeybears',plays:11,cover:CDN+'fa.spotifycdn.com/image/ab67616d00001e02dcb94702f79418db987c615b',url:'https://open.spotify.com/track/0SQs0HOHIQpnYzqCN1PSrU',id:'0SQs0HOHIQpnYzqCN1PSrU'},
-{nome:'Lá menor',curto:'Lá m',root:'A',minor:true,n:135,track:'“The Last In Line”',artist:'Dio',plays:13,cover:CDN+'ak.spotifycdn.com/image/ab67616d00001e0220656ec399a0b212afc31d30',url:'https://open.spotify.com/track/5fIZDuxfuM4tANRHZ8Btju',id:'5fIZDuxfuM4tANRHZ8Btju'}];
-
+{nome:'Sol maior',curto:'Sol',root:'G',minor:false,n:42,track:'“Faixa Exemplo Um”',artist:'Artista Exemplo A',plays:6,cover:'',url:'https://example.invalid/faixa-exemplo-1'},
+{nome:'Ré maior',curto:'Ré',root:'D',minor:false,n:38,track:'“Faixa Exemplo Dois”',artist:'Artista Exemplo B',plays:5,cover:'',url:'https://example.invalid/faixa-exemplo-2'},
+{nome:'Dó maior',curto:'Dó',root:'C',minor:false,n:31,track:'“Faixa Exemplo Três”',artist:'Artista Exemplo C',plays:4,cover:'',url:'https://example.invalid/faixa-exemplo-3'}];
 window.CB_PLAY=keys;
 let cbObservers=[];
 let cbHashHandled=false;
@@ -40,17 +35,9 @@ let LINK_COVERS={}; /* preenchido no acabamento; enhance inicial usa vazio */
 const revealIO=trackObs(new IO(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');revealIO.unobserve(e.target)}}),{threshold:.08}));
 root.querySelectorAll('section').forEach(sec=>revealIO.observe(sec));
 const rateio=[
-["Ozric Tentacles",3.39,1.18,'ozric','“Sploosh!”',8,'https://open.spotify.com/track/1wiGzDppeSfxx40XWXUyZw'],
-["Gilberto Gil",2.95,1.03,'gil','“Palco”',13,'https://open.spotify.com/track/2wL88cvKXUOfHuYVd62hji'],
-["Black Country Communion",2.89,1.01,'bcc','“Sway”',9,'https://open.spotify.com/artist/7by60V2ChbeiVhwXK5Jk6l'],
-["Deep Purple",2.27,.79,'purple','“Stormbringer”',12,'https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf'],
-["Joanne Shaw Taylor",2.16,.75,'joanne','“Creepin’”',165,'https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm'],
-["Medeski, Martin & Wood",2.04,.71,'mmw','“I Wanna Ride You”',13,'https://open.spotify.com/track/1zJDoUYkc0nEE0uCeWOphX'],
-["Black Sabbath",2.01,.70,'sabbath','“Children of the Sea”',14,'https://open.spotify.com/track/7MDBR4dEvtOGNyOBKNmP8n'],
-["Siena Root",1.83,.64,'siena','“Secrets”',14,'https://open.spotify.com/track/1ss4bFTY8QsBBaefZul5W0'],
-["Matthew Scott",1.63,.57,'matthew','“Where You Been”',7,'https://open.spotify.com/track/5cSGgY8J0U97bWhjjBeo9V'],
-["The Black Crowes",1.61,.56,'crowes','“Hard To Handle”',5,'https://open.spotify.com/track/05NYcsjJwOYq4jIiKPVj9p'],
-["Outros 4.979 artistas",264.04,92.1,'amorica',null,0,null]];
+["Artista Exemplo A",18.00,15.0,'exemplo-a','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1'],
+["Artista Exemplo B",12.00,10.0,'exemplo-b','“Faixa Exemplo Dois”',5,'https://example.invalid/faixa-exemplo-2'],
+["Outros artistas (exemplo)",90.00,75.0,'exemplo-outros',null,0,null]];
 const rEl=document.getElementById('cb-rateio');rEl.innerHTML='';
 rateio.forEach(([name,val,pct,img,track,plays,url])=>{
   const d=document.createElement('div');d.className='bar-row';d.setAttribute('role','button');d.tabIndex=0;
@@ -61,16 +48,16 @@ rateio.forEach(([name,val,pct,img,track,plays,url])=>{
   rEl.appendChild(d);
 });
 const conv=[
-['Cafezinhos',48,v=>Math.round(v).toLocaleString('pt-BR'),'cafezinhos compram meu ano inteiro de música (premissa: R$ 6 cada) — e cada um rende 39 horas de som.'],
-['Shows',942,v=>Math.round(v).toLocaleString('pt-BR'),'shows de 2 horas cabem no que eu ouvi em 2026. Um show por dia, por dois anos e meio.'],
-['Anúncios evitados',63,v=>'≈'+Math.round(v)+'h','de anúncios que eu não ouvi por ser Premium (estimativa: ≈1 min a cada 30 min no grátis).'],
-['Descobertas',4989,v=>Math.round(v).toLocaleString('pt-BR'),'artistas ouvidos no ano — cada descoberta custou 6 centavos da assinatura.']];
+['Cafezinhos',20,v=>Math.round(v).toLocaleString('pt-BR'),'cafezinhos compram o ano de música do exemplo (premissa: R$ 6 cada).'],
+['Shows',320,v=>Math.round(v).toLocaleString('pt-BR'),'shows de 2 horas cabem no que a Pessoa Exemplo ouviu.'],
+['Anúncios evitados',21,v=>'≈'+Math.round(v)+'h','de anúncios evitados no exemplo (estimativa declarada).'],
+['Descobertas',180,v=>Math.round(v).toLocaleString('pt-BR'),'artistas ouvidos no ano fictício de exemplo.']];
 const cBtns=document.getElementById('cb-convBtns'),cBox=document.getElementById('cb-convBox');cBtns.innerHTML='';
 function selConv(i){cBtns.querySelectorAll('.chip').forEach((c,j)=>c.classList.toggle('sel',i===j));
 cBox.innerHTML='<div class="num">0</div><p>'+conv[i][3]+'</p>';cBox.classList.remove('fadein');void cBox.offsetWidth;cBox.classList.add('fadein');
 countTo(cBox.querySelector('.num'),conv[i][1],conv[i][2])}
 conv.forEach((c,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=c[0];b.onclick=()=>selConv(i);cBtns.appendChild(b)});selConv(0);
-const monthCost=[['janeiro',146.5,.16],['fevereiro',149.3,.16],['março',253.9,.09],['abril',197.1,.12],['maio',186.1,.13],['junho',104.8,.23],['julho',226.8,.11],['agosto',158.9,.15],['setembro',173.3,.14],['outubro',132.5,.18],['novembro',86.6,.28],['dezembro (parcial)',67.4,.35]];
+const monthCost=[['janeiro',48.0,.21],['fevereiro',45.0,.22],['março',62.0,.16],['abril',55.0,.18],['maio',58.0,.17],['junho',40.0,.25],['julho',52.0,.19],['agosto',50.0,.20],['setembro',54.0,.19],['outubro',56.0,.18],['novembro',60.0,.17],['dezembro',60.0,.17]];
 const mr=document.getElementById('cb-monthRange'),mcBox=document.getElementById('cb-monthCostBox');
 function showMonthCost(){const m=monthCost[+mr.value];
 mcBox.innerHTML='<div class="num">R$ '+m[2].toLocaleString('pt-BR',{minimumFractionDigits:2})+'</div><p>por hora em <b style="color:var(--txt)">'+m[0]+'</b> — '+m[1].toLocaleString('pt-BR')+' horas ouvidas no mês</p>'}
@@ -78,7 +65,7 @@ mr.addEventListener('input',showMonthCost);showMonthCost();
 root.querySelector('#cb-extrato details').addEventListener('toggle',e=>{
   if(e.target.open)setTimeout(()=>root.querySelectorAll('.bar-fill').forEach(b=>b.style.width=b.dataset.w+'%'),60);
 });
-const SIGNS=[{"name": "Capricórnio", "glyph": "♑", "dates": "22/12–19/01", "hours": 127.6, "plays": 1942, "owner": "The Vintage Caravan", "ownerMin": 464, "tracks": [{"t": "On the Run", "a": "The Vintage Caravan", "plays": 7, "url": "https://open.spotify.com/track/0jJqXjcy3LwwD7gFT5Ds7H", "cover": null, "id": "0jJqXjcy3LwwD7gFT5Ds7H", "fallback": "vintage"}, {"t": "Gunpowder", "a": "Black Joe Lewis & The Honeybears", "plays": 5, "url": "https://open.spotify.com/track/2LtaRljWKja3dwenn9DTWH", "cover": null, "id": "2LtaRljWKja3dwenn9DTWH", "fallback": null}, {"t": "Cissy Strut", "a": "The Meters", "plays": 5, "url": "https://open.spotify.com/track/0WSlOSMLJWoWUpWci9nnRb", "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a93a02d8fbe0c68d22859506", "id": "0WSlOSMLJWoWUpWci9nnRb", "fallback": null}, {"t": "Outa-Space", "a": "Billy Preston", "plays": 4, "url": "https://open.spotify.com/track/17KFO56mkVEKR0v8qOPlkU", "cover": null, "id": "17KFO56mkVEKR0v8qOPlkU", "fallback": null}, {"t": "Future World - 2024 Remaster", "a": "Helloween", "plays": 4, "url": "https://open.spotify.com/track/1RJV0ehtxjfViTBsowIhEs", "cover": null, "id": "1RJV0ehtxjfViTBsowIhEs", "fallback": null}], "phrase": "Capricórnio não esperou o ano começar: entrou correndo, com The Vintage Caravan no volante.", "element": "Terra"}, {"name": "Aquário", "glyph": "♒", "dates": "20/01–18/02", "hours": 80.7, "plays": 1401, "owner": "Siena Root", "ownerMin": 248, "tracks": [{"t": "Lisa Never Wanted To Be Famous", "a": "Cory Wong", "plays": 10, "url": "https://open.spotify.com/track/61Yv0jbKiGOptr9Nb3f0B2", "cover": null, "id": "61Yv0jbKiGOptr9Nb3f0B2", "fallback": null}, {"t": "We (We Are Them) - Live", "a": "Siena Root", "plays": 7, "url": "https://open.spotify.com/track/3mjT2pP2CepFIR5RUFuQg3", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0272927e7b3d7581a0045e472a", "id": "3mjT2pP2CepFIR5RUFuQg3", "fallback": "siena"}, {"t": "Grande Vazio", "a": "Jack Doido", "plays": 7, "url": "https://open.spotify.com/track/6rsXdrhbtw7k4xm3P4yf1I", "cover": null, "id": "6rsXdrhbtw7k4xm3P4yf1I", "fallback": "jack"}, {"t": "Baianidade Nagô", "a": "Luiz Caldas", "plays": 7, "url": "https://open.spotify.com/track/6jGbIY8NFcFa9Eyvg1u605", "cover": null, "id": "6jGbIY8NFcFa9Eyvg1u605", "fallback": "luiz"}, {"t": "Sisters With Me", "a": "Tom Misch", "plays": 6, "url": "https://open.spotify.com/track/2ewg31VuWBIamb8f8APqw7", "cover": null, "id": "2ewg31VuWBIamb8f8APqw7", "fallback": null}], "phrase": "Aquário fugiu do óbvio: até a faixa campeã é de quem não queria ser famosa.", "element": "Ar"}, {"name": "Peixes", "glyph": "♓", "dates": "19/02–20/03", "hours": 271.3, "plays": 4580, "owner": "Ozric Tentacles", "ownerMin": 1162, "tracks": [{"t": "Keep It Hid", "a": "Dan Auerbach", "plays": 54, "url": "https://open.spotify.com/track/1ZSqvbKgFTls2KENmAye3N", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d3934f36aea56f5b990f52d4", "id": "1ZSqvbKgFTls2KENmAye3N", "fallback": "keepit"}, {"t": "I Wanna Ride You", "a": "Medeski, Martin & Wood", "plays": 9, "url": "https://open.spotify.com/track/1zJDoUYkc0nEE0uCeWOphX", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bb0315d0701ce5ac729f877b", "id": "1zJDoUYkc0nEE0uCeWOphX", "fallback": "mmw"}, {"t": "Shine It", "a": "Medeski, Martin & Wood", "plays": 6, "url": "https://open.spotify.com/track/69xdPh6CEOpwcP4ZpReWmH", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d13040a7598fcc219e86e4b6", "id": "69xdPh6CEOpwcP4ZpReWmH", "fallback": "mmw"}, {"t": "Measly Peace", "a": "Magic In Threes", "plays": 6, "url": "https://open.spotify.com/track/51k1RpDoAx4gzSM0KpIevR", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f88ba665968e13b81ed683d2", "id": "51k1RpDoAx4gzSM0KpIevR", "fallback": "magic"}, {"t": "Journey Into 1358", "a": "Eloy", "plays": 6, "url": "https://open.spotify.com/track/7rkkoUCzgp4VSbDPqiXB19", "cover": null, "id": "7rkkoUCzgp4VSbDPqiXB19", "fallback": null}], "phrase": "Peixes mergulhou fundo: Ozric Tentacles no comando e “Keep It Hid” em loop de maré.", "element": "Água"}, {"name": "Áries", "glyph": "♈", "dates": "21/03–19/04", "hours": 207.2, "plays": 3850, "owner": "Black Country Communion", "ownerMin": 1022, "tracks": [{"t": "Creepin'", "a": "Joanne Shaw Taylor", "plays": 162, "url": "https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dbfb20a6369b1e6c79992006", "id": "6Aag6dVH7JZtS8VkvGmofm", "fallback": "creepin"}, {"t": "4CHORDS", "a": "Steve Jackson", "plays": 7, "url": "https://open.spotify.com/track/59SJkxK5QpbLpvOA48GXmS", "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ff6c151bd15eb71b38b9c7aa", "id": "59SJkxK5QpbLpvOA48GXmS", "fallback": null}, {"t": "How Sweet It Is", "a": "Mr. Scruff", "plays": 7, "url": "https://open.spotify.com/track/2BuDoRqFOpQhIgtunarbur", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a7062480d5729d350c80612c", "id": "2BuDoRqFOpQhIgtunarbur", "fallback": null}, {"t": "Intersection", "a": "Peter Somuah", "plays": 7, "url": "https://open.spotify.com/track/5CqXOaDtcShPBtbAuFX9wR", "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02803c8bf74d5dfc897ef2d67b", "id": "5CqXOaDtcShPBtbAuFX9wR", "fallback": null}, {"t": "Token Chokin'", "a": "Cactus", "plays": 7, "url": "https://open.spotify.com/track/026u4legIOnPKS1Pu3M9IS", "cover": null, "id": "026u4legIOnPKS1Pu3M9IS", "fallback": null}], "phrase": "Áries não pediu licença: “Creepin’” 162 vezes, fogo em repetição.", "element": "Fogo"}, {"name": "Touro", "glyph": "♉", "dates": "20/04–20/05", "hours": 191.6, "plays": 3017, "owner": "The Black Crowes", "ownerMin": 347, "tracks": [{"t": "The Welterweight", "a": "All Them Witches", "plays": 6, "url": "https://open.spotify.com/track/4hwNAhUexLQBoklsa5MRov", "cover": null, "id": "4hwNAhUexLQBoklsa5MRov", "fallback": null}, {"t": "Black Smoke Rising", "a": "Greta Van Fleet", "plays": 4, "url": "https://open.spotify.com/track/32BEasyNQgqXQJKoVa0fUw", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257b7f789d328c205b4d15893", "id": "32BEasyNQgqXQJKoVa0fUw", "fallback": "greta"}, {"t": "Solas", "a": "The Answer", "plays": 4, "url": "https://open.spotify.com/track/2luiN1L7rNW579AT3sPANj", "cover": null, "id": "2luiN1L7rNW579AT3sPANj", "fallback": null}, {"t": "Blues Keep Chasing Me", "a": "Kenny Neal", "plays": 4, "url": "https://open.spotify.com/track/1IP0cqeEZe2lWF2le0uN7w", "cover": null, "id": "1IP0cqeEZe2lWF2le0uN7w", "fallback": null}, {"t": "In The Garden", "a": "THE BAND FEEL", "plays": 4, "url": "https://open.spotify.com/track/19dZBZghLgwHZ6IlsQsyOO", "cover": null, "id": "19dZBZghLgwHZ6IlsQsyOO", "fallback": null}], "phrase": "Touro foi peso e constância: The Black Crowes no topo, sem pressa de sair do ringue.", "element": "Terra"}, {"name": "Gêmeos", "glyph": "♊", "dates": "21/05–20/06", "hours": 116.3, "plays": 1689, "owner": "Brant Bjork", "ownerMin": 342, "tracks": [{"t": "Orbits", "a": "Miles Davis", "plays": 5, "url": "https://open.spotify.com/track/5AO8TeKZeo6ouwNaDn8xVE", "cover": null, "id": "5AO8TeKZeo6ouwNaDn8xVE", "fallback": null}, {"t": "Lazy Wizards", "a": "Brant Bjork", "plays": 4, "url": "https://open.spotify.com/track/0yQpQxpKlkPkW6QmontZ5s", "cover": null, "id": "0yQpQxpKlkPkW6QmontZ5s", "fallback": "brant"}, {"t": "PERPÉTUO", "a": "Black Pantera", "plays": 4, "url": "https://open.spotify.com/track/2OIkwlfcRxzsAAX6CbIyYx", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e9219e8cb27a20c185bd311", "id": "2OIkwlfcRxzsAAX6CbIyYx", "fallback": "pantera"}, {"t": "Plumajilla", "a": "Mondo Drag", "plays": 3, "url": "https://open.spotify.com/track/2sW8AhcUReD63KAqCXd2Cc", "cover": null, "id": "2sW8AhcUReD63KAqCXd2Cc", "fallback": null}, {"t": "Old Gods", "a": "Valley of the Sun", "plays": 3, "url": "https://open.spotify.com/track/6PfwU19vfQwcjOBxdsiAS3", "cover": null, "id": "6PfwU19vfQwcjOBxdsiAS3", "fallback": null}], "phrase": "Gêmeos orbitou entre mundos: Brant Bjork de um lado, Miles Davis do outro.", "element": "Ar"}, {"name": "Câncer", "glyph": "♋", "dates": "21/06–22/07", "hours": 230.7, "plays": 3812, "owner": "Gilberto Gil", "ownerMin": 799, "tracks": [{"t": "Bach, JS: Orchestral Suite No. 2 in B Minor, BWV 1067: VII. Badinerie", "a": "Johann Sebastian Bach", "plays": 42, "url": "https://open.spotify.com/track/0cHsQRp0exeZOOOvjaWYYu", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b86fa7f68c2f0bcef9e57d3", "id": "0cHsQRp0exeZOOOvjaWYYu", "fallback": "bach"}, {"t": "Step Aside", "a": "Goodbye June", "plays": 22, "url": "https://open.spotify.com/track/5hmAx18RDdlqvN1ikcPCC1", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c69583746db7a0e997ae76", "id": "5hmAx18RDdlqvN1ikcPCC1", "fallback": "goodbye"}, {"t": "Virtual Insanity - Remastered 2013", "a": "Jamiroquai", "plays": 9, "url": "https://open.spotify.com/track/2Bxt2qamL6iu0XN0Td484J", "cover": null, "id": "2Bxt2qamL6iu0XN0Td484J", "fallback": null}, {"t": "Espírito Selvagem", "a": "Maglore", "plays": 6, "url": "https://open.spotify.com/track/2oqxsz92LecGAaks8LyYOx", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0250ce2bd6c21e3a293676a6a7", "id": "2oqxsz92LecGAaks8LyYOx", "fallback": "maglore"}, {"t": "The Tower - 2001 Remaster", "a": "Bruce Dickinson", "plays": 6, "url": "https://open.spotify.com/track/2vtndPqt85wg3Mz7ktTyAk", "cover": null, "id": "2vtndPqt85wg3Mz7ktTyAk", "fallback": "bruce"}], "phrase": "Câncer guardou a casa com Gilberto Gil — e Bach tocando 42 vezes na sala.", "element": "Água"}, {"name": "Leão", "glyph": "♌", "dates": "23/07–22/08", "hours": 168.1, "plays": 3486, "owner": "Iron Maiden", "ownerMin": 208, "tracks": [{"t": "E Se Livros Fossem Líquidos_ (Poeta Fora da Lei Pt II)", "a": "Criolo", "plays": 9, "url": "https://open.spotify.com/track/57TjhOsBp0xSPAGC8oLzDi", "cover": null, "id": "57TjhOsBp0xSPAGC8oLzDi", "fallback": "criolo"}, {"t": "Sábado à Noite", "a": "Seu Jorge", "plays": 7, "url": "https://open.spotify.com/track/7v1lJBUCnGA3tS41W9zXsI", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b93748504c32f0f7821ffce9", "id": "7v1lJBUCnGA3tS41W9zXsI", "fallback": "seujorge"}, {"t": "Andar com fé", "a": "Gilberto Gil", "plays": 6, "url": "https://open.spotify.com/track/2BvDFQOl4JieEGK2cgKOey", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02369d09bf4a3e24e2fb38e598", "id": "2BvDFQOl4JieEGK2cgKOey", "fallback": "gil"}, {"t": "Barulho de Fafá", "a": "Di Melo", "plays": 6, "url": "https://open.spotify.com/track/1jW7LI1zMqBFXLdR7dViFi", "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f778b68c7515c545352f6bb6", "id": "1jW7LI1zMqBFXLdR7dViFi", "fallback": "dimelo"}, {"t": "Lucro (Descomprimindo)", "a": "BaianaSystem", "plays": 6, "url": "https://open.spotify.com/track/5iRaOjjwXRAFWQCxCR6IY6", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bbea75e2b79982c0444932c0", "id": "5iRaOjjwXRAFWQCxCR6IY6", "fallback": "baiana"}], "phrase": "Leão rugiu com Iron Maiden, mas quem mais repetiu foi Criolo: juba com biblioteca.", "element": "Fogo"}, {"name": "Virgem", "glyph": "♍", "dates": "23/08–22/09", "hours": 175.8, "plays": 2792, "owner": "Medeski, Martin & Wood", "ownerMin": 293, "tracks": [{"t": "Bad Penny", "a": "Rory Gallagher", "plays": 8, "url": "https://open.spotify.com/track/3DmHaJ9zYKj5Snos05lkVF", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ad696fbe950f614e3a2c235c", "id": "3DmHaJ9zYKj5Snos05lkVF", "fallback": null}, {"t": "Scene Four: Beyond This Life", "a": "Dream Theater", "plays": 6, "url": "https://open.spotify.com/track/28IUH0VA4gT9jcBwd6mEtC", "cover": null, "id": "28IUH0VA4gT9jcBwd6mEtC", "fallback": "dream"}, {"t": "Fique Rico ou Moralismo 2", "a": "Froid", "plays": 5, "url": "https://open.spotify.com/track/0khmVL1esHvcZU9G3XLGin", "cover": null, "id": "0khmVL1esHvcZU9G3XLGin", "fallback": "froid"}, {"t": "Live Your Live", "a": "Pete Josef", "plays": 5, "url": "https://open.spotify.com/track/1CAr9UWLFSimJHouIEc089", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dcbf63088756d611bb98dc3a", "id": "1CAr9UWLFSimJHouIEc089", "fallback": null}, {"t": "Scene Eight: The Spirit Carries On", "a": "Dream Theater", "plays": 5, "url": "https://open.spotify.com/track/7ycz6sgZWp4wvF53BZVTjE", "cover": null, "id": "7ycz6sgZWp4wvF53BZVTjE", "fallback": "dream"}], "phrase": "Virgem organizou o caos: Medeski, Martin & Wood no topo e Dream Theater em duas cenas.", "element": "Terra"}, {"name": "Libra", "glyph": "♎", "dates": "23/09–22/10", "hours": 101.8, "plays": 1733, "owner": "Matthew Scott", "ownerMin": 586, "tracks": [{"t": "Combination", "a": "Aerosmith", "plays": 9, "url": "https://open.spotify.com/track/0b4nzqHtFuOkRpz82nNST9", "cover": null, "id": "0b4nzqHtFuOkRpz82nNST9", "fallback": "aerosmith"}, {"t": "Scars", "a": "The Temperance Movement", "plays": 6, "url": "https://open.spotify.com/track/3rLH2I3E70YUj0aoHlMmmU", "cover": null, "id": "3rLH2I3E70YUj0aoHlMmmU", "fallback": "temperance"}, {"t": "Silverlight Blues", "a": "The Temperance Movement", "plays": 6, "url": "https://open.spotify.com/track/47pBQimLio6AVhTuPbK150", "cover": null, "id": "47pBQimLio6AVhTuPbK150", "fallback": "temperance"}, {"t": "Eat You Alive", "a": "The Temperance Movement", "plays": 6, "url": "https://open.spotify.com/track/60xrz7M0Va34hNzilpOJ0B", "cover": null, "id": "60xrz7M0Va34hNzilpOJ0B", "fallback": "temperance"}, {"t": "Nobody's Fault", "a": "Aerosmith", "plays": 5, "url": "https://open.spotify.com/track/3Pu5aCn5aIAPx628zh8K1G", "cover": null, "id": "3Pu5aCn5aIAPx628zh8K1G", "fallback": "aerosmith"}], "phrase": "Libra pesou a balança pra contemplação: Matthew Scott somou 586 minutos no período.", "element": "Ar"}, {"name": "Escorpião", "glyph": "♏", "dates": "23/10–21/11", "hours": 109.4, "plays": 2780, "owner": "Bruce Dickinson", "ownerMin": 255, "tracks": [{"t": "Os Oim do Meu Amor", "a": "Cordel do Fogo Encantado", "plays": 14, "url": "https://open.spotify.com/track/3MnC7tDVwTcYtsWhXeCATX", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f7e07d172a5061eb32fcbfc", "id": "3MnC7tDVwTcYtsWhXeCATX", "fallback": "cordel"}, {"t": "Darkside of Aquarius - 2026 Remix", "a": "Bruce Dickinson", "plays": 10, "url": "https://open.spotify.com/track/5uwifdMxXXkIdy6VCo6YX1", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a0eedbb8775c4d672aa5f3b3", "id": "5uwifdMxXXkIdy6VCo6YX1", "fallback": "bruce"}, {"t": "Heal the Waters", "a": "ARK", "plays": 7, "url": "https://open.spotify.com/track/5xyrceWQGgHaeqyzyvmWtS", "cover": null, "id": "5xyrceWQGgHaeqyzyvmWtS", "fallback": null}, {"t": "Accident of Birth - 2026 Remix", "a": "Bruce Dickinson", "plays": 7, "url": "https://open.spotify.com/track/4c795dDx8fW1QkHeYn0vgO", "cover": null, "id": "4c795dDx8fW1QkHeYn0vgO", "fallback": "bruce"}, {"t": "No Escape From Now (feat. Tony Iommi)", "a": "Ozzy Osbourne", "plays": 6, "url": "https://open.spotify.com/track/3EJAW7s7KWyiJvmKAtDTgA", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cbcb8d621802bca323ec01f7", "id": "3EJAW7s7KWyiJvmKAtDTgA", "fallback": null}], "phrase": "Escorpião foi fundo e direto: Bruce Dickinson no topo, Cordel do Fogo Encantado no coração.", "element": "Água"}, {"name": "Sagitário", "glyph": "♐", "dates": "22/11–21/12", "hours": 102.8, "plays": 1581, "owner": "The Black Crowes", "ownerMin": 267, "tracks": [{"t": "Whipping Post", "a": "Allman Brothers Band", "plays": 21, "url": "https://open.spotify.com/track/701oRFDRzsz3WdhCFOtUJj", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281f19e21f6b2d06dd695719b", "id": "701oRFDRzsz3WdhCFOtUJj", "fallback": "whipping"}, {"t": "Greyed Out Doors", "a": "Newselph", "plays": 20, "url": "https://open.spotify.com/track/5nuqUaZ8KHvl5UV7bTAjA3", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ebc7d0e70d6328fa014dcf62", "id": "5nuqUaZ8KHvl5UV7bTAjA3", "fallback": "newselph"}, {"t": "Ponta Pólen", "a": "Curumin", "plays": 9, "url": "https://open.spotify.com/track/0OHm7sDLYrIECERsx5oolD", "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02212ef3011b80447e92f2b2e8", "id": "0OHm7sDLYrIECERsx5oolD", "fallback": null}, {"t": "Sticks", "a": "Ulysses Owens Jr.", "plays": 5, "url": "https://open.spotify.com/track/39YF99UusIcNWX45udzDmb", "cover": null, "id": "39YF99UusIcNWX45udzDmb", "fallback": null}, {"t": "Midnight in Harlem", "a": "Tedeschi Trucks Band", "plays": 4, "url": "https://open.spotify.com/track/1ncSAZD0bzvU3cu0uPLbWd", "cover": null, "id": "1ncSAZD0bzvU3cu0uPLbWd", "fallback": null}], "phrase": "Sagitário apontou pra estrada: “Whipping Post” 21 vezes, sem olhar pra trás.", "element": "Fogo"}];
+const SIGNS=[{"name": "Capricórnio", "glyph": "♑", "dates": "22/12–19/01", "hours": 50.0, "plays": 800, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "terra", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Aquário", "glyph": "♒", "dates": "20/01–18/02", "hours": 51.0, "plays": 810, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "ar", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Peixes", "glyph": "♓", "dates": "19/02–20/03", "hours": 52.0, "plays": 820, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "água", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Áries", "glyph": "♈", "dates": "21/03–19/04", "hours": 53.0, "plays": 830, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "fogo", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Touro", "glyph": "♉", "dates": "20/04–20/05", "hours": 54.0, "plays": 840, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "terra", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Gêmeos", "glyph": "♊", "dates": "21/05–20/06", "hours": 55.0, "plays": 850, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "ar", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Câncer", "glyph": "♋", "dates": "21/06–22/07", "hours": 56.0, "plays": 860, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "água", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Leão", "glyph": "♌", "dates": "23/07–22/08", "hours": 57.0, "plays": 870, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "fogo", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Virgem", "glyph": "♍", "dates": "23/08–22/09", "hours": 58.0, "plays": 880, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "terra", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Libra", "glyph": "♎", "dates": "23/09–22/10", "hours": 59.0, "plays": 890, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "ar", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Escorpião", "glyph": "♏", "dates": "23/10–21/11", "hours": 60.0, "plays": 900, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "água", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}, {"name": "Sagitário", "glyph": "♐", "dates": "22/11–21/12", "hours": 61.0, "plays": 910, "owner": "Artista Exemplo A", "ownerMin": 120, "element": "fogo", "phrase": "Leitura criativa de exemplo sobre dados fictícios.", "tracks": [{"t": "Faixa Exemplo Um", "a": "Artista Exemplo A", "plays": 6, "url": "https://example.invalid/faixa-exemplo-1", "id": "EXEMPLO00000000000001", "cover": ""}]}];
 function railDots(rail,dots){const n=rail.children.length;dots.innerHTML='';for(let i=0;i<n;i++)dots.appendChild(document.createElement('i'));
 function upd(){const max=rail.scrollWidth-rail.clientWidth;const p=max>0?rail.scrollLeft/max:0;const idx=Math.round(p*(n-1));
 dots.querySelectorAll('i').forEach((d,j)=>d.classList.toggle('on',j===idx))}
@@ -123,28 +110,10 @@ au:'<svg viewBox="0 0 30 21"><rect width="30" height="21" fill="#00247D"/><path 
 ca:'<svg viewBox="0 0 30 21"><rect width="30" height="21" fill="#ffffff"/><rect width="7" height="21" fill="#D80621"/><rect x="23" width="7" height="21" fill="#D80621"/><path d="M15 4l1.2 3 2.8-1-1.4 2.8 2.4 1.2-3 .8.6 3h-5.2l.6-3-3-.8 2.4-1.2L11 6l2.8 1Z" fill="#D80621"/></svg>',
 xx:'<svg viewBox="0 0 30 21"><rect width="30" height="21" fill="#1a1721"/><text x="15" y="15.5" text-anchor="middle" font-size="13" font-weight="800" fill="#ccc5b8">?</text></svg>'};
 const geo=[
-{pais:'Reino Unido',curto:'Reino Unido',flag:'uk',x:45.5,y:24,dx:-26,total:'42,7% · 5.093 min',artistas:[
-['Ozric Tentacles','Somerset','1.337 min · 11,2%','ozric','https://open.spotify.com/artist/0Iv00ucAIqr5KVS7bXGFa9'],
-['Deep Purple','Hertford','893 min · 7,5%','purple','https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf'],
-['Joanne Shaw Taylor','Wednesbury','850 min · 7,1%','joanne','https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm'],
-['Black Sabbath','Birmingham','791 min · 6,6%','sabbath','https://open.spotify.com/artist/5M52tdBnJaKSvOpJGz8mfZ'],
-['The Rolling Stones','Londres','617 min · 5,2%','stones','https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe'],
-['The Temperance Movement','Glasgow','606 min · 5,1%','temperance','https://open.spotify.com/artist/3SUI6pbPumjijbLHHY6vss']]},
-{pais:'EUA',curto:'EUA',flag:'us',x:20.5,y:37,dx:10,total:'26,2% · 3.118 min',artistas:[
-['Black Country Communion','Estados Unidos','1.138 min · 9,6%','bcc','https://open.spotify.com/artist/7by60V2ChbeiVhwXK5Jk6l'],
-['Medeski, Martin & Wood','Nova York','802 min · 6,7%','mmw','https://open.spotify.com/track/1zJDoUYkc0nEE0uCeWOphX'],
-['The Black Crowes','Atlanta','633 min · 5,3%','crowes','https://open.spotify.com/track/05NYcsjJwOYq4jIiKPVj9p'],
-['Gary Clark Jr.','Austin','545 min · 4,6%','gary','https://open.spotify.com/track/2NTDt9Fiqp5wTBM6cLO6Bu']]},
-{pais:'Brasil',curto:'Brasil',flag:'br',x:28,y:71,total:'9,8% · 1.162 min',artistas:[
-['Gilberto Gil','Salvador','1.162 min · 9,8%','gil','https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr']]},
-{pais:'Suécia',curto:'Suécia',flag:'se',x:52.5,y:17,dx:30,total:'6,0% · 721 min',artistas:[
-['Siena Root','Estocolmo','721 min · 6,0%','siena','https://open.spotify.com/artist/119lba2E5Wz6tQUlSu3Q1l']]},
-{pais:'Austrália',curto:'Austrália',flag:'au',x:83.5,y:74,total:'5,2% · 617 min',artistas:[
-['Electric Mary','Melbourne','617 min · 5,2%','electric','https://open.spotify.com/artist/5L1rOWU3saDGam8QkWPDqO']]},
-{pais:'Canadá',curto:'Canadá',flag:'ca',x:16,y:24,dx:-2,total:'4,7% · 565 min',artistas:[
-['Rush','Toronto','565 min · 4,7%','rush','https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq']]},
-{pais:'Sem origem confirmada',curto:'sem origem',flag:'xx',x:66,y:49,total:'5,4% · 640 min',artistas:[
-['Matthew Scott','origem não confirmada','640 min · 5,4%','matthew','https://open.spotify.com/track/5cSGgY8J0U97bWhjjBeo9V']]}];
+{pais:'País Exemplo',curto:'País Exemplo',flag:'xx',x:45.5,y:24,dx:-26,total:'40,0% · 400 min',artistas:[
+['Artista Exemplo A','Cidade Exemplo','400 min · 40,0%','exemplo-a','https://example.invalid/artista-exemplo-a']]},
+{pais:'Brasil (exemplo)',curto:'Brasil',flag:'br',x:28,y:71,total:'25,0% · 250 min',artistas:[
+['Artista Exemplo B','Cidade Exemplo','250 min · 25,0%','exemplo-b','https://example.invalid/artista-exemplo-b']]}];
 const gp=document.getElementById('cb-geoPins'),gbx=document.getElementById('cb-geoBox');gp.innerHTML='';
 const mapInner=document.getElementById('cb-mapInner'),mapReset=document.getElementById('cb-mapReset'),geoLegend=document.getElementById('cb-geoLegend');geoLegend.innerHTML='';
 let geoZoomed=false;
@@ -164,11 +133,11 @@ l.onclick=()=>selGeo(i,true);geoLegend.appendChild(l)});
 mapReset.onclick=()=>{mapInner.style.transform='translate(0,0) scale(1)';geoZoomed=false;mapReset.classList.remove('on')};
 selGeo(0,false);
 const duelData={
-util:["Dia útil — eu no comando","Eu escolho o que toca — mas pulo mais: impaciência de quem tá trabalhando. Pico às 14h.",'gil','“Creepin’” — Joanne Shaw Taylor, 163x em dias úteis','https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm'],
-fds:["Fim de semana — o aleatório manda","Entrego o ouvido pro destino — e pulo bem menos. Pico ao meio-dia, sem pressa.",'ozric','“Step Aside” — Goodbye June, 24x no fim de semana','https://open.spotify.com/track/5hmAx18RDdlqvN1ikcPCC1']};
+util:["Dia útil — exemplo","Texto fictício de exemplo para o dia útil.",'exemplo-a','“Faixa Exemplo Um” — Artista Exemplo A, 6x (exemplo)','https://example.invalid/faixa-exemplo-1'],
+fds:["Fim de semana — exemplo","Texto fictício de exemplo para o fim de semana.",'exemplo-b','“Faixa Exemplo Dois” — Artista Exemplo B, 5x (exemplo)','https://example.invalid/faixa-exemplo-2']};
 const dbx=document.getElementById('cb-duelBox');
-document.getElementById('cb-splitImgUtil').src=COVERS.gil;
-document.getElementById('cb-splitImgFds').src=COVERS.ozric;
+document.getElementById('cb-splitImgUtil').src=COVERS['exemplo-a'];
+document.getElementById('cb-splitImgFds').src=COVERS['exemplo-b'];
 let duelSide='util';
 function selDuel(k){duelSide=k;
 dbx.innerHTML='<div class="withcover fadein"><img src="'+COVERS[duelData[k][2]]+'" alt=""><div style="min-width:0"><h3>'+duelData[k][0]+'</h3><p>'+duelData[k][1]+'</p><a class="spotlink" href="'+duelData[k][4]+'"'+previewAttr(duelData[k][4])+'\" target="_blank" rel="noopener">'+PLAY_ICON+'<span>'+duelData[k][3]+'</span></a></div></div>'}
@@ -182,51 +151,44 @@ split.addEventListener('pointermove',e=>{if(dragging)splitFromEvent(e)});
 ['pointerup','pointercancel'].forEach(ev=>split.addEventListener(ev,()=>dragging=false));
 splitRange.addEventListener('input',()=>setSplit(+splitRange.value));
 selDuel('util');
-const week=[["seg",6.35],["ter",5.64],["qua",6.08],["qui",6.72],["sex",7.28],["sáb",8.09],["dom",6.43]];
+const week=[["seg",2.10],["ter",1.90],["qua",2.00],["qui",2.20],["sex",2.40],["sáb",2.80],["dom",2.30]];
 const dayData=[
-['Segunda','Joanne Shaw Taylor','592 min no ano','“Creepin’”',160,'https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm','creepin','https://open.spotify.com/track/6Aag6dVH7JZtS8VkvGmofm'],
-['Terça','Black Country Communion','398 min no ano','“Any Way the Wind Blows” — The Cold Stares',6,'https://open.spotify.com/track/6b3AxcFd30h4dx7nPXraRF','bcc'],
-['Quarta','Medeski, Martin & Wood','311 min no ano','“E Se Livros Fossem Líquidos” — Criolo',7,'https://open.spotify.com/track/57TjhOsBp0xSPAGC8oLzDi','mmw','https://open.spotify.com/track/28IUH0VA4gT9jcBwd6mEtC'],
-['Quinta','Medeski, Martin & Wood','454 min no ano','“I Wanna Ride You” — Medeski, Martin & Wood',9,'https://open.spotify.com/track/1zJDoUYkc0nEE0uCeWOphX','mmw'],
-['Sexta','Gilberto Gil','686 min no ano','“Ponta Pólen” — Curumin',10,'https://open.spotify.com/track/0OHm7sDLYrIECERsx5oolD','gil'],
-['Sábado','Matthew Scott','592 min no ano','“Step Aside” — Goodbye June',22,'https://open.spotify.com/track/5hmAx18RDdlqvN1ikcPCC1','mirrors','https://open.spotify.com/track/5cSGgY8J0U97bWhjjBeo9V'],
-['Domingo','Black Country Communion','452 min no ano','“Lisa Never Wanted To Be Famous” — Cory Wong',8,'https://open.spotify.com/track/61Yv0jbKiGOptr9Nb3f0B2','bcc']];
+['Segunda','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],
+['Terça','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],
+['Quarta','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],
+['Quinta','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],
+['Sexta','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],
+['Sábado','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],
+['Domingo','Artista Exemplo A','120 min no ano (exemplo)','“Faixa Exemplo Um”',6,'https://example.invalid/faixa-exemplo-1','exemplo-a'],];
 const wk=document.getElementById('cb-weekBars'),dayBox=document.getElementById('cb-dayBox');wk.innerHTML='';
 function selDay(i){wk.querySelectorAll('button').forEach((c,j)=>c.classList.toggle('sel',i===j));
 const d=dayData[i];
 dayBox.innerHTML='<div class="withcover fadein"><img src="'+COVERS[d[6]]+'" alt="'+d[1]+'"><div style="min-width:0"><div class="m">'+d[0]+' · dono do dia</div><h3>'+d[1]+'</h3><p>'+d[2]+' nas '+d[0].toLowerCase()+'s. Faixa mais repetida: '+d[3]+', '+d[4]+'x.</p><a class="spotlink" href="'+d[5]+'"'+previewAttr(d[5])+'\" target="_blank" rel="noopener">'+PLAY_ICON+'<span>Ouvir no Spotify</span></a></div></div>'}
 week.forEach(([d,h],i)=>{const w=document.createElement('button');if(i>=5)w.className='fds';w.innerHTML='<i></i><span>'+d+'<br>'+h.toLocaleString('pt-BR')+'h</span>';w.title=d+': '+h+'h por dia';w.setAttribute('aria-label',dayData[i][0]+': dono '+dayData[i][1]);w.onclick=()=>{selDuel(i>=5?'fds':'util');selDay(i)};wk.appendChild(w)});
 selDay(5);
-trackObs(new IO((es,o)=>{if(es[0].isIntersecting){wk.querySelectorAll('i').forEach((b,i)=>b.style.height=(week[i][1]/8.09*72)+'%');o.disconnect()}},{threshold:.3})).observe(wk);
+trackObs(new IO((es,o)=>{if(es[0].isIntersecting){wk.querySelectorAll('i').forEach((b,i)=>b.style.height=(week[i][1]/2.80*72)+'%');o.disconnect()}},{threshold:.3})).observe(wk);
 const skipped=[
-['“Whipping Post”','Allman Brothers Band',18,21,'https://open.spotify.com/track/701oRFDRzsz3WdhCFOtUJj','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281f19e21f6b2d06dd695719b'],
-['“Os Oim do Meu Amor”','Cordel do Fogo Encantado',11,15,'https://open.spotify.com/track/3MnC7tDVwTcYtsWhXeCATX','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f7e07d172a5061eb32fcbfc'],
-['“I Wanna Ride You”','Medeski, Martin & Wood',8,13,'https://open.spotify.com/track/1zJDoUYkc0nEE0uCeWOphX','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bb0315d0701ce5ac729f877b'],
-['“Measly Peace”','Magic In Threes',7,17,'https://open.spotify.com/track/51k1RpDoAx4gzSM0KpIevR','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f88ba665968e13b81ed683d2'],
-['“E Se Livros Fossem Líquidos”','Criolo',7,12,'https://open.spotify.com/track/57TjhOsBp0xSPAGC8oLzDi',null,'criolo'],
-['“Perfect Man”','Buffalo Fuzz',6,8,'https://open.spotify.com/track/62AUjyLBcIPnpu8r6Onl1X','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cdde1b11fbc2192962befc66']];
+['“Faixa Exemplo Um”','Artista Exemplo A',2,6,'https://example.invalid/faixa-exemplo-1',null,'exemplo-a'],
+['“Faixa Exemplo Dois”','Artista Exemplo B',1,5,'https://example.invalid/faixa-exemplo-2',null,'exemplo-b']];
 document.getElementById('cb-skipList').innerHTML=skipped.map(s=>
 '<div class="trackrow"><img src="'+(s[5]||COVERS[s[6]])+'" alt="'+s[1]+'" loading="lazy"><div class="info"><b>'+s[0]+'</b><span>'+s[1]+' · pulada '+s[2]+' de '+s[3]+' vezes</span></div><a class="spotlink" href="'+s[4]+'"'+previewAttr(s[4])+'\" target="_blank" rel="noopener" aria-label="Ouvir '+s[0]+' no Spotify">'+PLAY_ICON+'<span>Ouvir</span></a></div>').join('');
 const shuffleData={
-escolho:[25.5,'Quando eu escolho, pulo <b style="color:var(--txt)">25,5%</b> das vezes. Meu maior crítico sou eu mesmo.'],
-aleatorio:[8.5,'No aleatório, pulo só <b style="color:var(--txt)">8,5%</b>. O destino escolhe melhor que eu — três vezes melhor.']};
+escolho:[18.0,'Quando escolho, pulo <b style="color:var(--txt)">18,0%</b> das vezes (exemplo fictício).'],
+aleatorio:[9.0,'No aleatório, pulo só <b style="color:var(--txt)">9,0%</b> (exemplo fictício).']};
 const sFill=document.getElementById('cb-shuffleFill'),sTxt=document.getElementById('cb-shuffleTxt');
 function selShuffle(k){root.querySelectorAll('#cb-shuffleToggle button').forEach(c=>c.classList.toggle('sel',c.dataset.k===k));
-sFill.style.width=(shuffleData[k][0]/25.5*100)+'%';sTxt.innerHTML=shuffleData[k][1]}
+sFill.style.width=(shuffleData[k][0]/18.0*100)+'%';sTxt.innerHTML=shuffleData[k][1]}
 root.querySelectorAll('#cb-shuffleToggle button').forEach(c=>c.onclick=()=>selShuffle(c.dataset.k));
 trackObs(new IO((es,o)=>{if(es[0].isIntersecting){selShuffle('escolho');o.disconnect()}},{threshold:.4})).observe(sFill);
 const strata=[
-['<10 mil','211 artistas · 20%','O porão do ouvido: artistas que quase ninguém conhece — e eu sigo.',[
-['Picanha de Chernobill','2.450 ouvintes/mês','“Anhangabablues”','https://open.spotify.com/track/0r1rdsmLA2JM6a7lBmeRb4','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028b135e1021805d484671f830']]],
-['10–100 mil','293 artistas · 28%','A cena independente: nome conhecido no rolê, invisível no algoritmo.',[
-['Maglore','98.834 ouvintes/mês','“Me Deixa Legal”','https://open.spotify.com/track/621ULqVzOVNajx6uO4IjiE','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257f8930cc673cc71d95238f9'],
-['Cascadura','27.221 ouvintes/mês','“Todas As Ondas”','https://open.spotify.com/track/6VlXoLLG4GPwDXn7uvknog','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024129a8d35df3d4f4d4d16d3f']]],
-['100 mil–1 mi','292 artistas · 27%','O meio do caminho: carreira sólida, sem virar produto de massa.',[
-['Di Melo','366.535 ouvintes/mês','“A Vida Em Seus Métodos Diz Calma”','https://open.spotify.com/track/6niY7onsGQgK2sgF9XrYir','https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0235428e70f89fc95e0906df7b'],
-['Scalene','149.762 ouvintes/mês','“Sublimação”','https://open.spotify.com/track/4wKgWW7AJa5rM2nViIvtoe','https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025a2baa7d808020470ec09092']]],
-['>1 mi','268 artistas · 25%','Os gigantes que eu também ouço — minoria na minha biblioteca.',[
-['The Police','38,1 milhões/mês','“Roxanne”','https://open.spotify.com/track/3EYOJ48Et32uATr9ZmLnAo','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022043dd3544a339547d04b436'],
-['The Rolling Stones','27,4 milhões/mês','“Gimme Shelter”','https://open.spotify.com/track/6H3kDe7CGoWYBabAeVWGiD','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022af30c881bb23cfb82a8cf99']]]];
+['<10 mil','40 artistas · 22%','Camada de exemplo: artistas pouco conhecidos.',[
+['Artista Exemplo C','8.000 ouvintes/mês (exemplo)','“Faixa Exemplo Três”','https://example.invalid/faixa-exemplo-3','']]],
+['10–100 mil','60 artistas · 33%','Camada de exemplo: cena independente.',[
+['Artista Exemplo B','45.000 ouvintes/mês (exemplo)','“Faixa Exemplo Dois”','https://example.invalid/faixa-exemplo-2','']]],
+['100 mil–1 mi','50 artistas · 28%','Camada de exemplo: meio do caminho.',[
+['Artista Exemplo A','120.000 ouvintes/mês (exemplo)','“Faixa Exemplo Um”','https://example.invalid/faixa-exemplo-1','']]],
+['>1 mi','30 artistas · 17%','Camada de exemplo: artistas grandes.',[
+['Artista Exemplo D','2 milhões/mês (exemplo)','“Faixa Exemplo Quatro”','https://example.invalid/faixa-exemplo-4','']]]];
 const stBtns=document.getElementById('cb-strataBtns'),stBox=document.getElementById('cb-strataBox');stBtns.innerHTML='';
 function selStrata(i){stBtns.querySelectorAll('button').forEach((c,j)=>c.classList.toggle('sel',i===j));
 const s=strata[i];
@@ -234,25 +196,21 @@ stBox.innerHTML='<div class="fadein"><div class="m">'+s[1]+' dos que sigo</div><
 s[3].map(a=>'<div class="trackrow"><img src="'+a[4]+'" alt="'+a[0]+'" loading="lazy"><div class="info"><b>'+a[0]+'</b><span>'+a[1]+' · '+a[2]+'</span></div><a class="spotlink" href="'+a[3]+'"'+previewAttr(a[3])+'\" target="_blank" rel="noopener" aria-label="Ouvir '+a[0]+' no Spotify">'+PLAY_ICON+'<span>Ouvir</span></a></div>').join('')+'</div>'}
 strata.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML=s[0]+'<small>'+s[1].split(' · ')[1]+'</small>';b.onclick=()=>selStrata(i);stBtns.appendChild(b)});selStrata(1);
 const bpmBands=[
-['Lento','<90 bpm · 333 faixas',82,'Respiro fundo: o som de rede, de fim de tarde sem pressa.',[
-['“Mun Rá”','Sabotage, Instituto · 88 bpm · 12x','https://open.spotify.com/track/6DqvKqY9qJ8GTQ87Q6fpOZ','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02832bcd179f478e29e21149c8'],
-['“6 Minutos”','Otto e Ilhan Ersahin · 77 bpm · 11x','https://open.spotify.com/track/7HdukeWQLDCLWFHEOUYYR4','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02068c6bfc789f3bdf210c786c']]],
-['Caminhada','90–110 · 838 faixas',100,'O passo do dia a dia: onde mora a maior parte das minhas playlists.',[
-['“Decolagem”','Dieguito Reis e convidados · 108 bpm · 15x','https://open.spotify.com/track/1rEBQsE7emJv5MINSUFKMU','https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025142a27b0134cf383d87d4b9'],
-['“Palco”','Gilberto Gil · 108 bpm · 13x','https://open.spotify.com/track/2wL88cvKXUOfHuYVd62hji','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0254ce64c143c750fb00478044']]],
-['Trote','110–130 · 589 faixas',119,'Meu ritmo médio mora aqui: 119 bpm, caminhada rápida quase correndo.',[
-['“Heroes”','David Bowie · 112 bpm · 15x','https://open.spotify.com/track/7Jh1bpe76CNTCgdgAdBw4Z','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02204f41d52743c6a9efd62985'],
-['“Todas As Ondas”','Cascadura · 110 bpm · 11x','https://open.spotify.com/track/6VlXoLLG4GPwDXn7uvknog','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024129a8d35df3d4f4d4d16d3f']]],
-['Corrida','130+ · 828 faixas',152,'Adrenalina pura: um terço das faixas corre — o ouvido também treina.',[
-['“The Last In Line”','Dio · 173 bpm · 13x','https://open.spotify.com/track/5fIZDuxfuM4tANRHZ8Btju','https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0220656ec399a0b212afc31d30'],
-['“O Telefone Tocou Novamente”','Los Sebosos Postizos · 152 bpm · 11x','https://open.spotify.com/track/4u77rxNx2y59B8vWyQuzPI','https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0234405823b27144e3ecb2f0d7']]]];
+['Lento','<90 bpm · 90 faixas (exemplo)',82,'Texto fictício de exemplo.',[
+['“Faixa Exemplo Um”','Artista Exemplo A · 82 bpm · 6x','https://example.invalid/faixa-exemplo-1','']]],
+['Caminhada','90–110 · 140 faixas (exemplo)',100,'Texto fictício de exemplo.',[
+['“Faixa Exemplo Dois”','Artista Exemplo B · 100 bpm · 5x','https://example.invalid/faixa-exemplo-2','']]],
+['Trote','110–130 · 80 faixas (exemplo)',104,'Ritmo médio fictício de exemplo: 104 bpm.',[
+['“Faixa Exemplo Três”','Artista Exemplo C · 104 bpm · 4x','https://example.invalid/faixa-exemplo-3','']]],
+['Corrida','130+ · 60 faixas (exemplo)',145,'Texto fictício de exemplo.',[
+['“Faixa Exemplo Quatro”','Artista Exemplo D · 145 bpm · 3x','https://example.invalid/faixa-exemplo-4','']]]];
 const bpmBtns=document.getElementById('cb-bpmBtns'),bpmBox=document.getElementById('cb-bpmBox'),heart=root.querySelector('.heart');bpmBtns.innerHTML='';
 function selBpm(i){bpmBtns.querySelectorAll('button').forEach((c,j)=>c.classList.toggle('sel',i===j));
 const b=bpmBands[i];heart.style.animationDuration=(60/b[2])+'s';
 bpmBox.innerHTML='<div class="fadein"><div class="m" style="color:var(--pink)">'+b[1]+'</div><p style="color:var(--mut);margin:5px 0 6px">'+b[3]+' Coração batendo a ≈'+b[2]+' bpm.</p>'+
 b[4].map(a=>'<div class="trackrow"><img src="'+a[3]+'" alt="'+a[0]+'" loading="lazy"><div class="info"><b>'+a[0]+'</b><span>'+a[1]+'</span></div><a class="spotlink" href="'+a[2]+'"'+previewAttr(a[2])+'\" target="_blank" rel="noopener" aria-label="Ouvir '+a[0]+' no Spotify">'+PLAY_ICON+'<span>Ouvir</span></a></div>').join('')+'</div>'}
 bpmBands.forEach((b,i)=>{const btn=document.createElement('button');btn.innerHTML=b[0]+'<small>'+b[1].split(' · ')[0]+'</small>';btn.onclick=()=>selBpm(i);bpmBtns.appendChild(btn)});selBpm(2);
-trackObs(new IO((es,o)=>{if(es[0].isIntersecting){document.getElementById('cb-needle').style.left='47%';o.disconnect()}},{threshold:.4})).observe(document.getElementById('cb-needle'));
+trackObs(new IO((es,o)=>{if(es[0].isIntersecting){document.getElementById('cb-needle').style.left='35%';o.disconnect()}},{threshold:.4})).observe(document.getElementById('cb-needle'));
 
 
 /* cartão de perfil compartilhável */
@@ -282,16 +240,16 @@ ctx.fillText('C A I X A   P R E T A   S O N O R A',222,124);
 ctx.fillStyle='#a79e91';ctx.font='600 29px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
 ctx.fillText('meu perfil sonoro · 2026',222,166);
 ctx.fillStyle='#f5efe3';ctx.font='900 118px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-ctx.fillText('George',84,330);
+ctx.fillText('Pessoa Exemplo',84,330);
 ctx.fillStyle='#a79e91';ctx.font='650 34px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-ctx.fillText('@g3orge_barros',88,382);
+ctx.fillText('@pessoa_exemplo',88,382);
 ctx.fillStyle='#f5efe3';ctx.font='850 56px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
 ctx.fillText('Meu ano soa em',86,486);
 const tg=ctx.createLinearGradient(86,0,760,0);tg.addColorStop(0,'#e3a72f');tg.addColorStop(1,'#f2c14e');
 ctx.fillStyle=tg;ctx.font='900 92px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
 ctx.fillText('Sol maior.',84,580);
 /* capas reais em círculos */
-const faces=[COVERS.ozric,COVERS.gil,COVERS.creepin];
+const faces=[]; /* capas de exemplo removidas */
 for(let i=0;i<faces.length;i++){const im=await loadImg(faces[i]);if(!im)continue;
 const cx=790+i*0,cy=300+i*118,r=74-i*8;
 ctx.save();ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.clip();
@@ -299,7 +257,7 @@ const sc=Math.max((r*2)/im.width,(r*2)/im.height);
 ctx.drawImage(im,cx-im.width*sc/2,cy-im.height*sc/2,im.width*sc,im.height*sc);ctx.restore();
 ctx.strokeStyle='rgba(227,167,47,.65)';ctx.lineWidth=4;ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.stroke()}
 /* grade de assinatura */
-const stats=[['119 bpm','o ritmo do meu ano'],['47%','underground'],['Inglaterra','onde meu ouvido mora'],['R$ 0,15','por hora de música']];
+const stats=[['104 bpm','ritmo do ano (exemplo)'],['35%','underground (exemplo)'],['País Exemplo','onde o ouvido mora (exemplo)'],['R$ 0,19','por hora (exemplo)']];
 stats.forEach((st,i)=>{const x=86+(i%2)*462,y=650+Math.floor(i/2)*196,w=432,h=168;
 ctx.fillStyle='rgba(14,12,19,.66)';rr(x,y,w,h,30);ctx.fill();
 ctx.strokeStyle='rgba(255,255,255,.10)';ctx.lineWidth=2;rr(x,y,w,h,30);ctx.stroke();
@@ -308,19 +266,19 @@ ctx.fillText(st[0],x+34,y+78);
 ctx.fillStyle='#a79e91';ctx.font='600 29px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
 ctx.fillText(st[1],x+34,y+126)});
 ctx.fillStyle='#a79e91';ctx.font='600 28px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-ctx.fillText('feito sob encomenda · @g3orge_barros',86,1268);
+ctx.fillText('feito sob encomenda · @pessoa_exemplo',86,1268);
 }
 drawCard();
 function cardBlob(){return new Promise(res=>card.toBlob(res,'image/png'))}
 function saveCard(blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);
-a.download='caixa-preta-sonora-george.png';root.appendChild(a);a.click();a.remove();
+a.download='caixa-preta-sonora-exemplo.png';root.appendChild(a);a.click();a.remove();
 setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 const shareStatus=document.getElementById('cb-shareStatus');
 document.getElementById('cb-downloadCard').onclick=async()=>{const b=await cardBlob();if(b){saveCard(b);shareStatus.textContent='Imagem baixada. Pronta pra postar.'}};
 document.getElementById('cb-shareCard').onclick=async()=>{
 const blob=await cardBlob();if(!blob)return;
-const file=new File([blob],'caixa-preta-sonora-george.png',{type:'image/png'});
-const data={files:[file],title:'Caixa Preta Sonora',text:'Minha assinatura sonora de 2026: Sol maior, 119 bpm, 47% underground. E a sua?'};
+const file=new File([blob],'caixa-preta-sonora-exemplo.png',{type:'image/png'});
+const data={files:[file],title:'Caixa Preta Sonora',text:'Assinatura sonora de exemplo (dados fictícios): Sol maior, 104 bpm, 35% underground. E a sua?'};
 if(navigator.canShare&&navigator.canShare(data)){
 try{await navigator.share(data);shareStatus.textContent='Compartilhado.'}
 catch(e){if(e&&e.name!=='AbortError'){saveCard(blob);shareStatus.textContent='Compartilhar não rolou aqui — baixei a imagem pra você.'}}
@@ -331,13 +289,7 @@ LINK_COVERS={};
 keys.forEach(k=>LINK_COVERS[k.url]=k.cover);
 rateio.forEach(r=>{if(r[6])LINK_COVERS[r[6]]=COVERS[r[3]]});
 geo.forEach(g=>g.artistas.forEach(a=>LINK_COVERS[a[4]]=COVERS[a[3]]));
-Object.assign(LINK_COVERS,{
-'https://open.spotify.com/track/1ZSqvbKgFTls2KENmAye3N':COVERS.keepit,
-'https://open.spotify.com/track/2wL88cvKXUOfHuYVd62hji':COVERS.gil,
-'https://open.spotify.com/track/1wiGzDppeSfxx40XWXUyZw':COVERS.ozric,
-'https://open.spotify.com/track/7HdukeWQLDCLWFHEOUYYR4':keys[5].cover,
-'https://open.spotify.com/track/6LD3no7MTmPoyFoBh4UNDX':keys[4].cover,
-'https://instagram.com/g3orge_barros':(document.getElementById('cb-logo')||{}).src||''});
+Object.assign(LINK_COVERS,{}); /* capas reais removidas: exemplo */
 function enhance(scope){
  if(!scope||!scope.querySelectorAll)return;
  scope.querySelectorAll('img').forEach(im=>{
